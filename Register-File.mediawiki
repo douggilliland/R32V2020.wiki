@@ -50,13 +50,13 @@
 * Read/Write from CPU
 * Reset to 0x0000 at power up and reset
 
-* r6 - Data Space Address Pointer
+=== r6 - Data Space Address Pointer ===
 
 * Read/Write from CPU
 * Reset to 0x0000 at power up and reset
 * Directly accesses BlockRAM attached to Data Address space address bits
 
-* r7 - Instruction Space Address Pointer
+=== r7 - Instruction Space Address Pointer ===
 
 * Read/Write from CPU
 * Reset to 0x0000 at power up and reset
