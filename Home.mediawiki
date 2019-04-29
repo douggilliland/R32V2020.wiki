@@ -8,7 +8,8 @@
 
 * [[Architecture]] - R32V2020 architecture document(s).
 * [[Software Support]] - R32V2020 architecture document(s).
-* [[Target Hardware]] - FPGA Resource Requirements for porting to other FPGAs. 
+* [[Target Hardware]] - FPGA Resource Requirements for porting to other FPGAs.
+* [[Peripheral Interfaces]] - IP that was developed under Multicomp and other projects.
 
 == Ownership ==
 
