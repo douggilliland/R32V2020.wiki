@@ -4,6 +4,12 @@
 
 <img src="http://land-boards.com/blwiki/images/2/2c/EP4-FPGA-VGA.jpg"></img>
 
+== EP4CE6 Resources ==
+
+* Cyclone IV lowest end part
+* Logic Elements (LEs) = 6276
+* Embedded Memory (1Kx9 blocks) = 30
+
 == Advantages to the Spartan as a target ==
 
 * Spartan FPGA boards are inexpensive and widely available.
