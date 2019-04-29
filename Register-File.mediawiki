@@ -44,6 +44,7 @@
 
 * Readable from CPU
 * Written at push/pulls
+* [[Stack Operational Details]]
 
 === r5 - Peripheral Space Address Pointer ===
 
