@@ -3,7 +3,10 @@
 * Hardware that has already been tested with the [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project]
 ** Altera EP4CE6 FPGA – 50 MHz clock
 ** USB-Serial
+*** ACIA (UART interface)
 ** PS/2 keyboard
-** VGA
+** VGA - two versions
+*** Memory Mapped, 64 columns by 32 rows, SVGA resolution
+*** ANSI Terminal with ACIA (UART interface)
 ** Keys, LEDs, Buzzer
 ** 4 digit, 7 segment display
