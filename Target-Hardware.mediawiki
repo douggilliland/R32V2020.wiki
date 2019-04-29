@@ -1,6 +1,6 @@
 == Initial Target Hardware ==
 
-* Initial specific target is an Altera EP4CE6 FPGA.
+* Initial specific target is an [http://land-boards.com/blwiki/index.php?title=Cyclone_IV_FPGA_EP4CE6E22C8N_Development_Board_USB_V2Altera EP4CE6 FPGA Development Board].
 
 == Targeting other FPGAs ==
 
