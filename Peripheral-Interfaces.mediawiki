@@ -1,8 +1,10 @@
 == Tested Peripheral Interfaces ==
 
 * Hardware that has already been tested with the [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project]:
-** Altera EP4CE6 FPGA – 50 MHz clock
-** USB-Serial
+** [https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-iv/cyiv-51001.pdf Altera EP4CE6 FPGA]
+*** 50 MHz clock
+*** 30 of 1K BlockRAM
+** USB-Serial Interface
 *** ACIA (UART interface)
 ** PS/2 keyboard
 ** VGA - two versions
