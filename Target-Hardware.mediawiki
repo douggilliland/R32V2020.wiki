@@ -21,6 +21,7 @@
 *** Even the Altera EP2 FPGA family has enough BlockRAM for a minimal system
 
 == Comparison of EP2 and EP4 Boards ==
+
 {| class="wikitable"
 ! Feature
 ! EP2C5
