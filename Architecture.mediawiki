@@ -19,11 +19,6 @@
 ** [[Stack Space]]
 ** [[Peripheral (I/O) Space]]
 
-=== Peripheral (I/O Space) ===
-
-* Supports 8, 16, 32-bit data interfaces
-* 32-bit address
-
 == Ownership ==
 
 * We all build on the shoulders of giants.
