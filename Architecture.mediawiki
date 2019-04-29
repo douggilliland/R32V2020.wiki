@@ -14,10 +14,10 @@
 == Address Spaces ==
 
 * Four address spaces
-** Instruction Space
-** Data Space
-** Stack Space
-** Peripheral (I/O) Space
+** [[Instruction Space]]
+** [[Data Space]]
+** [[Stack Space]]
+** [[Peripheral (I/O) Space]]
 
 === Instruction Space ===
 
