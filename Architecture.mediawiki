@@ -2,11 +2,56 @@
 
 * [https://github.com/douggilliland/R32V2020/tree/master/Architecture/Architecture%20Specs Architecture documents for R32V2020]
 
+= Architectural Overview =
+
+* Physically separate Memory Spaces for Instruction, Data, Stack and Peripherals
+* 32-bits of data and address for Instruction, Data and Stack
+* Peripheral space can be byte-word-long values
+* 16 Registers in Register File
+** Some are dedicated and some are general purpose
+** All registers reset to known values at reset/power up
+
+== Address Spaces ==
+
+* Four address spaces
+** Instruction Space
+** Data Space
+** Stack Space
+** Peripheral (I/O) Space
+
+=== Instruction Space ===
+
+* All instructions are 32-bits
+** Instruction code fields in consistent positions
+* Read-only from the CPU
+** No self modifying code for security reasons
+** Loadable via physical connection to FPGA via program loader
+* 32-bit instruction Pointer address register
+* Auto-increments after read
+
+=== Data Space ===
+
+* 32-bits address/data
+* Register-Data Space access only
+* 32-bit Data Space Pointer address register
+
+=== Stack Space ===
+
+* 32-bits address/data
+* Pushes all registers at call
+** Multiple cycle push
+* Pulls most registers at return
+** Multiple cycle pull
+
+=== Peripheral (I/O Space) ===
+
+* Supports 8, 16, 32-bit data interfaces
+* 32-bit address
+
 == Ownership ==
 
 * We all build on the shoulders of giants.
 
 == Warning ==
 
-* Use at your own risk.
-** If you brick your part or it melt to a puddle, it's on you not me.
+* No warranty is expressed or implied.
