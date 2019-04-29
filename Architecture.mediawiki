@@ -7,9 +7,7 @@
 * Physically separate Memory Spaces for Instruction, Data, Stack and Peripherals
 * 32-bits of data and address for Instruction, Data and Stack
 * Peripheral space can be byte-word-long values
-* 16 Registers in Register File
-** Some are dedicated and some are general purpose
-** All registers reset to known values at reset/power up
+* [[Register File]]
 * [[Arithmetic Logic Unit (ALU)]]
 ** [[ALU Arithmetic operations]]
 ** [[ALU Logical operations]]
