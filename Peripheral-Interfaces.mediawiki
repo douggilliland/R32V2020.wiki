@@ -1,6 +1,6 @@
 == Tested Peripheral Interfaces ==
 
-* Hardware that has already been tested with the [http://searle.hostei.com/grant/Multicomp/index.html|Multicomp project]
+* Hardware that has already been tested with the [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project]
 ** Altera EP4CE6 FPGA – 50 MHz clock
 ** USB-Serial
 ** PS/2 keyboard
