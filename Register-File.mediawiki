@@ -1,3 +1,5 @@
+= Register File Details =
+
 * 16 registers (r0-r15)
 * All registers are 32-bits
 * Some registers are dedicated and some registers are general purpose
