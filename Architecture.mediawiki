@@ -10,6 +10,10 @@
 * 16 Registers in Register File
 ** Some are dedicated and some are general purpose
 ** All registers reset to known values at reset/power up
+* [[Arithmetic Logic Unit (ALU)]]
+** [[ALU Arithmetic operations]]
+** [[ALU Logical operations]]
+** [[Shift/Rotate operations]]
 
 == Address Spaces ==
 
