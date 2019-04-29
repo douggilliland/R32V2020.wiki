@@ -1,24 +1,27 @@
 = Land Boards - R32V2020 - Targeting other FPGAs =
 
-* R32V2020 is a 32-bit RISC core specifically targeted at Altera Spartan FPGAs
-* R32V2020 could be targeted to any FPGA that has sufficient Logic Elements and internal RAM blocks
+* R32V2020 is a 32-bit RISC core specifically targeted at Altera Spartan FPGAs.
+* R32V2020 could be targeted to any FPGA that has sufficient Logic Elements and internal RAM blocks.
 
 == Advantages to the Spartan as a target ==
 
-* Boards are inexpensive and widely available
-* There's enough BlockRAM in a Spartan FPGA to have separate Instruction, Data and Stack Memory
-* This makes CPU design much simpler since there's very little multiplexing of address/data for common busses
-* See the Architecture document(s) for details
+* Spartan FPGA boards are inexpensive and widely available.
+* There's enough BlockRAM in a Spartan FPGA to have separate Instruction, Data and Stack Memory.
+* This makes CPU design much simpler since there's very little multiplexing of address/data for common busses.
+* See the Architecture document(s) for details.
 
-== Minimum Resource Requirements ==
+== Minimum FPGA Resource Requirements ==
 
-* Constraints
+* Minimum FPGA is set by these constraints
 ** 32-bit data (4 of 1K Blocks in the Spartan FPGAs)
 ** Three address spaces (Three spaces times four blocks = 12 blocks minimum)
-** The Spartan EP4 FPGA has 30 of 1KB blocks
-** Peripherals can use some blocks
-** The Instruction space can be synthesized in logic to reduce RAM requirements
-*** Even the Altera EP2 FPGA family has enough BlockRAM for a minimal system
+*** Instruction Space
+**** The Instruction space can be synthesized in logic to reduce RAM requirements
+*** Data Space
+*** Stack Space
+*** Peripherals will use some additional blocks.
+** The Spartan EP4CE6 FPGA has 30 of 1KB blocks.
+*** Even the smallest Altera EP2 FPGA part has enough BlockRAM for a minimal configuration
 
 == Comparison of EP2 and EP4 Boards ==
 
