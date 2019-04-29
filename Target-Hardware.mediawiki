@@ -1,4 +1,4 @@
-= Land Boards - R32V2020 =
+== Initial Target Hardware ==
 
 * Initial specific target is an Altera EP4CE6 FPGA.
 
