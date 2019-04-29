@@ -1,24 +1,24 @@
-== R32V2020 - 32-Bit RISC ==
+= R32V2020 - 32-Bit RISC =
 
 * The R32V2020 is a 32-bit RISC CPU.
 * The R32V2020 is coded in VHDL.
 * CPU is intended to be implemented in an FPGA.
 
-== Documents ==
+= Documents =
 
 * [[Architecture]] - R32V2020 architecture document(s).
 * [[Target Hardware]] - FPGA Resource Requirements for porting to other FPGAs.
 * [[Peripheral Interfaces]] - Peripheral IP that was developed under [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project] and other projects.
 * [[Software Support]] - Software Support document(s).
 
-== Ownership ==
+= Ownership =
 
 * We all stand on the shoulders of giants.
 ** Grant Searle's [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project].
 ** Neil Crook's [https://github.com/nealcrook/multicomp6809 improvements to Multicomp].
 * The concepts in this RISC design are found in any Computer Architecture Design textbook.
 
-== Warning ==
+= Warning =
 
 * Use at your own risk.
 ** If you brick your part or it melt to a puddle, it's on you not me.
