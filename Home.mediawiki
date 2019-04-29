@@ -7,9 +7,9 @@
 = Documents =
 
 * [[Architecture]] - R32V2020 architecture document(s).
-* [[Target Hardware]] - FPGA Resource Requirements for porting to other FPGAs.
+* [[Target Hardware]] - FPGA Resource Requirements for porting R32V2020 to other FPGAs.
 * [[Peripheral Interfaces]] - Peripheral IP that was developed under [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project] and other projects.
-* [[Software Support]] - Software Support document(s).
+* [[Software Support]] - R32V2020 Software Support document(s).
 
 = Ownership =
 
