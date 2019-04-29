@@ -1,4 +1,8 @@
-= Land Boards - R32V2020 - Targeting other FPGAs =
+= Land Boards - R32V2020 =
+
+* Initial specific target is an Altera EP4CE6 FPGA.
+
+== Targeting other FPGAs ==
 
 * R32V2020 is a 32-bit RISC core specifically targeted at Altera Spartan FPGAs.
 * R32V2020 could be targeted to any FPGA that has sufficient Logic Elements and BlockRAM blocks.
