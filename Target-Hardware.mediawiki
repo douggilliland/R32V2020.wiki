@@ -6,8 +6,9 @@
 == Advantages to the Spartan as a target ==
 
 * Spartan FPGA boards are inexpensive and widely available.
-* There's enough BlockRAM in a Spartan FPGA to have separate Instruction, Data and Stack Memory.
-* This makes CPU design much simpler since there's very little multiplexing of address/data for common busses.
+* There's enough BlockRAM in a Spartan FPGA to have separate Instruction, Data and Stack Memory spaces.
+* This makes CPU design much simpler since there's very little need for multiplexing of address/data for common busses.
+** Produces significant bandwidth improvements
 * See the Architecture document(s) for details.
 
 == Minimum FPGA Resource Requirements ==
