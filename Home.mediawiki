@@ -6,7 +6,7 @@
 
 == Folders ==
 
-* [[Architecture]] - R32V2020 architecture document(s).
+* [https://github.com/douggilliland/R32V2020/tree/master/Architecture|Architecture] - R32V2020 architecture document(s).
 * [[Software Support]] - R32V2020 architecture document(s).
 * [[Target Hardware]] - FPGA Resource Requirements for porting to other FPGAs. 
 
