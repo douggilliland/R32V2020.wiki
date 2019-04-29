@@ -20,5 +20,5 @@
 
 = Warning =
 
-* No warranty express or implied.
+* No warranty expressed or implied.
 
