@@ -1,4 +1,6 @@
-= Land Boards - R32V2020 - 32-Bit RISC on Altera Spartan FPGAs =
+= R32V2020 Wiki Page =
+
+== Land Boards - - 32-Bit RISC on Altera Spartan FPGAs ==
 
 * These are the files for the R32V2020.
 * The R32V2020 is a 32-bit RISC implemented in an FPGA.
