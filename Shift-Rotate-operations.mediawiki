@@ -25,7 +25,7 @@
 == [[Big-vs-Little-Endian|endswap]] ==
 * Swap around the endian-ness of a long
 
-== To Do ==
+= Wish List =
 
 * Implement larger shift in future builds?
 ** Implement barrel shifter
