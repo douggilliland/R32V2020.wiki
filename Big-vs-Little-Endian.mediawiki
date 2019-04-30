@@ -14,7 +14,8 @@
 = Solution =
 
 * endswap - opcode that swaps the endian of a long
-*** d0-d7 get moved to d24-d32, d8-d15 get moved to d16-d23, d16-d23 get moved to d8-d15, and d24-d31 get moved to d0-d7
+** d0-d7 get moved to d24-d32, d8-d15 get moved to d16-d23, d16-d23 get moved to d8-d15, and d24-d31 get moved to d0-d7
+** Relatively easy to implement in the FPGA ALU
 
 = Example =
 
