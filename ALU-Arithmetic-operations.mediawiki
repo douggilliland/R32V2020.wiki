@@ -5,4 +5,4 @@
 
 * Arithmetic operations affect the [[Register-File#r3__Condition_Code_Register|
 Condition Code Register]]
-
+** Arithmetic operations set or clear the appropriate bits depending on the result of the operation
