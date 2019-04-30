@@ -1,4 +1,4 @@
-* Fragment of a list file (Example taken from here).
+* Fragment of a list file ([https://stackoverflow.com/questions/16154870/how-to-read-a-nasm-assembly-program-lst-listing-file Example taken from here]).
 <pre>
     45                                  main:
     46                                  
