@@ -18,6 +18,10 @@
 ** Produces significant bandwidth improvements
 * See the Architecture document(s) for details.
 
+= Porting to other FPGAs =
+
+* [[Porting to other FPGAs|Porting R32V2020 to other FPGAs]].
+
 = Ownership =
 
 * We all stand on the shoulders of giants.
