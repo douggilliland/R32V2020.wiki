@@ -8,6 +8,8 @@
 ** r1 is count (shift by 1)
 * Arithmetic shift right (extended sign)
 ** r1 is count (shift by 1)
+* [[Big-vs-Little-Endian|endswap]]
+** Swap around the endian-ness of a long
 
 == To Do ==
 
