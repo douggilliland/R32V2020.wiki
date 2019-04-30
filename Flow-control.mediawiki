@@ -1,4 +1,4 @@
-* Flow control operates based on the Condition Code Register
-** CCR bits are is set by [[ALU-Arithmetic-operations|arithmetic]] or [[ALU-Logical-operations|logical]] operations
+* Flow control operates based on bits in the the [[Register-File#r3__Condition_Code_Register|Condition Code Register]]
+** CCR bits are  set by [[ALU-Arithmetic-operations|arithmetic]] or [[ALU-Logical-operations|logical]] operations
 * Flow control is performed by several instructions
 ** beq - branch if the result of the last arithmetic or logical operation was equal to zero
