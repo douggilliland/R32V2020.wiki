@@ -2,7 +2,7 @@
 
 * R32V2020 is a 32-bit RISC CPU.
 * R32V2020 is [[Why VHDL for the R32V2020|written in VHDL]].
-* R32V2020 is intended to be implemented in an FPGA.
+* R32V2020 is intended to be [[Target Hardware|implemented in an FPGA]].
 
 = Documents =
 
