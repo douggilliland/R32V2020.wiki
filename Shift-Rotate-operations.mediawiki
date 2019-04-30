@@ -1,10 +1,18 @@
 * Shift Left
 ** r1 is count (shift by 1)
-** Implement larger shift in future builds?
-*** Implement barrel shifter
-**** Large mux or by hot decoder and multiplier
-***** To left shift by n, do 2^n and multiply
-***** Need space tradeoof
-* Shift Right (count=0 to 31)
-* Rotate Left (count=0 to 31)
-* Rotate Right (count=0 to 31)
+* Shift Right
+** r1 is count (shift by 1)
+* Rotate Left
+** r1 is count (shift by 1)
+* Rotate Right
+** r1 is count (shift by 1)
+* Arithmetic shift right (extended sign)
+** r1 is count (shift by 1)
+
+== To Do ==
+
+* Implement larger shift in future builds?
+** Implement barrel shifter
+*** Large mux or by hot decoder and multiplier
+**** To left shift by n, do 2^n and multiply
+**** Need space tradeoof
