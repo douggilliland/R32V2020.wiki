@@ -10,7 +10,7 @@
 ** [[Shift/Rotate operations]]
 * [[Flow control]]
 
-== Address Spaces ==
+= Address Spaces =
 
 * Four address spaces
 ** [[Instruction Space]]
@@ -18,7 +18,7 @@
 ** [[Stack Space]]
 ** [[Peripheral (I/O) Space]]
 
-== Ownership ==
+= Ownership =
 
 * We all build on the shoulders of giants.
 
