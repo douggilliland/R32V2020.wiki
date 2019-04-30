@@ -5,4 +5,4 @@
 *** Can be saved as CSV and imported into the tool
 ** Common to both the VHDL instruction decoder and the software tools
 *** Instruction Decoder
-*** [[Software-Support Software tools]]
+*** [[Software-Support|Software tools]]
