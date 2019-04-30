@@ -1,6 +1,10 @@
 = Architectural Overview =
 
-* Physically separate Memory Spaces for Instruction, Data, Stack and Peripherals
+* Four physically separate Memory Spaces for Instruction, Data, Stack and Peripherals
+** [[Instruction Space]]
+** [[Data Space]]
+** [[Stack Space]]
+** [[Peripheral (I/O) Space]]
 * 32-bits of data and address for Instruction, Data and Stack
 * Peripheral space can be byte-word-long values
 * [[Register File]]
@@ -9,14 +13,6 @@
 ** [[ALU Logical operations]]
 ** [[Shift/Rotate operations]]
 * [[Flow control]]
-
-= Address Spaces =
-
-* Four address spaces
-** [[Instruction Space]]
-** [[Data Space]]
-** [[Stack Space]]
-** [[Peripheral (I/O) Space]]
 
 = Ownership =
 
