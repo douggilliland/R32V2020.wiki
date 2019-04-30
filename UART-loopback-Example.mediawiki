@@ -17,6 +17,7 @@
 == Assembly Code ==
 
 <pre>
+; starts with all registers initialized
 startLoop:
   lri r8,0x1230      ; peripheral's status register address, held in r8 for loop
   lri r9,0x1234      ; peripheral's data register address, held in r9 for loop
