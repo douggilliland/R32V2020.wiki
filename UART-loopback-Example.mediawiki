@@ -44,7 +44,7 @@ waitForTxReady:
 == Opcodes used ==
  
 * lri - load register with immediate value
-* add - add two register and store into a register (could be the same)
+* [https://github.com/douggilliland/R32V2020/wiki/ALU-Arithmetic-operations add] - add two register and store into a register (could be the same)
 ** Can also be used in conjunction with r0 (always contains 0x0000 to copy one register to another register
 * ldp - load a register from the peripheral addressed by r5 (the peripheral address register)
 * beq - flow control branch if the carry flag is set in the [[Register-File#r3__Condition_Code_Register CCR (r3)]]
