@@ -40,6 +40,23 @@
 * Set to 0xFFFF at power up and reset
 * Useful for two's complement math
 
+=== r3 - Condition Code Register ===
+
+* Bit field that represents the result of an operation
+** d0 (LSB) = Result of operation was Equal to Zero
+*** Used by BEZ opcode
+** d1 = Result of operation was Equal to One
+*** Used by BE1 opcode
+** d2 - Carry Set (ex: adds can overflow into the carry bit) (
+*** Used by BCS and BCC opcodes
+** d3 = Reached End of Stack Memory
+*** Program exception
+** d4 = Reached End of Instruction Memory 
+*** Program exception
+** d5 = Reached End of Program Memory
+*** Program exception
+** d6-d31 = Future Expansion
+
 === r4 - Stack Space Address Pointer ===
 
 * Readable from CPU
