@@ -2,6 +2,7 @@
 
 * Opcodes managed via spreadsheet
 ** [https://github.com/douggilliland/R32V2020/tree/master/Architecture/OpCodes Stored here]
+*** Can be saved as CSV and imported into the tool
 ** Common to both the VHDL instruction decoder and the software tools
 *** Instruction Decoder
-*** Software tools
+*** [[Software-Support Software tools]]
