@@ -9,7 +9,7 @@ python assembler.py <path to assembly file> <path to output file>
 Usage: python assembler.py <input assembly> <output binary></pre>
 
 = Adding/Updating Ops  =
-Modify `ops.csv` to add or change any operations.
+Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` to add or change any operations.
 
 = Running Tests =
 To run the tests, from a bash prompt (e.g. Git BASH) run
