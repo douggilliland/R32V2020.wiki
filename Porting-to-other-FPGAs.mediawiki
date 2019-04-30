@@ -17,7 +17,7 @@
 ** The Spartan EP4CE6 FPGA has 30 of 1KB blocks.
 *** Even the smallest Altera EP2 FPGA part has enough BlockRAM for a minimal configuration
 
-== Comparison of Loeest end EP2 and EP4 Boards ==
+== Comparison of Lowest end EP2 and EP4 Boards ==
 
 * These are the lowest end FPGAs in the Spartan II and Spartan IV FPGA families
 
