@@ -29,7 +29,9 @@
 * The second column is address or offset. For example 00000023 is the address where your prompt label askForKey: is.
 * Third column is binary value. For example if you look at your prompt text Press it translates directly to hex values 5072657373
 <pre>52 00000014 CD80                        int 0x80</pre>
-* reads like this:
-* source code line 52, offset 00000014 contains binary value CD80, compiled from instruction INT 0x80.
+* Reads like this:
+** Source code line 52
+** Offset 00000014 contains binary value CD80
+** Compiled from instruction INT 0x80.
 * You can also see that the next line that has an address next to it is 57 00000016, where the 16 came to be from the 14 before + 2 bytes for CD80
 
