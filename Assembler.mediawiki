@@ -1,5 +1,5 @@
 = Running =
-<pre>`bash
+<pre>bash
 python assembler.py <path to assembly file> <path to output file>
 </pre>
 
@@ -8,7 +8,7 @@ Modify `ops.csv` to add or change any operations.
 
 = Running Tests =
 To run the tests, from a bash prompt (e.g. Git BASH) run
-<pre>`bash
+<pre>bash
 ./tests/run.sh
 </pre>
 
