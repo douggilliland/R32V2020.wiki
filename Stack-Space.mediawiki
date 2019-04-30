@@ -1,6 +1,11 @@
 * 32-bits address/data
-* Pushes all registers at call
+* Pushes all registers at Jump Subroutine
 ** Multiple cycle push
 * Pulls most registers at return
 ** Multiple cycle pull
-
+* Finite depth of stack
+* Dependent on BlockRAM size
+* Always grows up
+* Data can be passed on the stack before the Jump Subroutine call
+** Data can be pulled relative to the stack address
+* Alternately data can be passed via allocated space in the Data BlockRAM
