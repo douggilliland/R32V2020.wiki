@@ -1,9 +1,7 @@
 = Historical Context =
 
 * There's a long history of endian battles.
-<blockquote>
-Endianness is of interest in computer science because two conflicting and incompatible formats are in common use: words may be represented in big-endian or little-endian format, depending on whether bits or bytes or other components are ordered from the big end (most significant bit) or the little end (least significant bit). 
-</blockquote>
+<blockquote>Endianness is of interest in computer science because two conflicting and incompatible formats are in common use: words may be represented in big-endian or little-endian format, depending on whether bits or bytes or other components are ordered from the big end (most significant bit) or the little end (least significant bit).  - [https://en.wikipedia.org/wiki/Endianness Endianness]</blockquote>
 * Both big and little endian have advantages.
 ** Readability.
 *** Reading memory and swapping around the bytes when displaying them is unnatural.
