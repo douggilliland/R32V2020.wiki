@@ -6,6 +6,7 @@
 * Test the transmit buffer ready bit
 * If the transmit buffer is full loop until transmit buffer is not full
 * Send out the received data
+* Loop back to the start
 
 == Assembly Code ==
 
