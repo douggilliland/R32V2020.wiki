@@ -1,3 +1,4 @@
 = Some real-world application examples =
 
 * [[UART loopback Example]]
+* [[ANSI Terminal Example]]
