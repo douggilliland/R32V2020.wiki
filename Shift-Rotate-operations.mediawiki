@@ -22,7 +22,7 @@
 * Uses r1 for count
 ** Provides future possibilities for different shifts
 
-== [[Big-vs-Little-Endian|endswap]] ==
+== [[Big-vs-Little-Endian|endswap]] - Swap Endian order of a long ==
 * Swap around the endian-ness of a long
 
 = Wish List =
