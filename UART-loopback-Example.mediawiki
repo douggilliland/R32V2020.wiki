@@ -1,4 +1,10 @@
-== Thumbnail of UART loopback example ==
+== Synopsis of UART loopback example ==
+
+* Uses an ACIA (UART) to receive and send characters
+* Loopback picks up receive value and sends it back out to the same ACIA
+* Useful for testing a lot of stuff with very limited hardware
+
+== Psuedo-Code ==
 
 * Read the status register of the ACIA (UART)
 * Test receive data present bit to see if there is data in the receive buffer
