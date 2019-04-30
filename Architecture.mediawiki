@@ -7,7 +7,7 @@
 ** [[Peripheral (I/O) Space]]
 * 32-bits of data and address for Instruction, Data and Stack
 * Peripheral space can be byte-word-long values
-* Small [Opcode set]
+* Small [[Opcode set]]
 * [[Register File]]
 * [[Arithmetic Logic Unit (ALU)]]
 ** [[ALU Arithmetic operations]]
