@@ -3,6 +3,11 @@
 python assembler.py <path to assembly file> <path to output file>
 </pre>
 
+== Run without a specified file ==
+
+<pre>C:\\GitHub\R32V2020\Assembler>c:\Python27\python.exe assembler.py
+Usage: python assembler.py <input assembly> <output binary></pre>
+
 = Adding/Updating Ops  =
 Modify `ops.csv` to add or change any operations.
 
