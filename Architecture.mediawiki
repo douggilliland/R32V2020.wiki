@@ -1,7 +1,3 @@
-= R32V2020 - Architecture Documents =
-
-* [https://github.com/douggilliland/R32V2020/tree/master/Architecture/Architecture%20Specs Architecture documents for R32V2020]
-
 = Architectural Overview =
 
 * Physically separate Memory Spaces for Instruction, Data, Stack and Peripherals
