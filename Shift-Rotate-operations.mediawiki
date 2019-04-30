@@ -1,15 +1,29 @@
-* Shift Left
-** r1 is count (shift by 1)
-* Shift Right
-** r1 is count (shift by 1)
-* Rotate Left
-** r1 is count (shift by 1)
-* Rotate Right
-** r1 is count (shift by 1)
-* Arithmetic shift right (extended sign)
-** r1 is count (shift by 1)
-* [[Big-vs-Little-Endian|endswap]]
-** Swap around the endian-ness of a long
+= Shift, Rotate, Swap Operations =
+
+== ls1 - Shift Left by one ==
+* Uses r1 for count
+** Provides future possibilities for different shifts
+
+== rs1 - Shift Right by one ==
+* Uses r1 for count
+** Provides future possibilities for different shifts
+
+== lr1 - Rotate Left by one ==
+* Uses r1 for count
+** Provides future possibilities for different shifts
+
+== rr1 - Rotate Right by one ==
+* Wraps around but that would shift off with rs1
+* Uses r1 for count
+** Provides future possibilities for different shifts
+
+== ras1 - Arithmetic shift right ==
+* Extendeds sign bit
+* Uses r1 for count
+** Provides future possibilities for different shifts
+
+== [[Big-vs-Little-Endian|endswap]] ==
+* Swap around the endian-ness of a long
 
 == To Do ==
 
