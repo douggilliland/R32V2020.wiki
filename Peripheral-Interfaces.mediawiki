@@ -17,3 +17,7 @@
 **** Expanding to Grand Piano scale
 ** 4 digit, 7 segment display
 *** Could be routed for debugging purposes
+
+= Peripheral Data Sizes =
+
+* Peripherals can be byte, short, or long sized
