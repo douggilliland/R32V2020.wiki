@@ -21,3 +21,5 @@
 = Peripheral Data Sizes =
 
 * Peripherals can be byte, short, or long sized
+* Byte devices connect to d0-d7
+* Short devices connect to d0-d15
