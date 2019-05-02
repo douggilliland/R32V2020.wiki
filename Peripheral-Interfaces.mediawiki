@@ -8,7 +8,7 @@
 *** ACIA (UART interface)
 ** PS/2 keyboard
 ** VGA - two versions
-*** Memory Mapped, 64 columns by 32 rows, SVGA resolution
+*** [[Memory Mapped Display|Memory Mapped, 64 columns by 32 rows, SVGA resolution]]
 *** ANSI Terminal with ACIA (UART interface)
 ** (4) Buttons
 ** (4) LEDs
