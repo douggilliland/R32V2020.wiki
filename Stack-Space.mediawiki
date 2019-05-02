@@ -1,8 +1,7 @@
 * 32-bits address/data
-* Pushes all registers at Jump Subroutine
-** Multiple cycle push
-* Pulls most registers at return
-** Multiple cycle pull
+* Push registers under program control before calling as the way to pass variables to routines
+* Always pushes the Instruction Pointer when calling subroutines
+* It is the responsibility of the programmer to adjust the stack for pushes that they did earlier (after return)
 * Finite depth of stack
 * Dependent on BlockRAM size
 * Always grows up
