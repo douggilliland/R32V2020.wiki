@@ -4,6 +4,7 @@
 * R32V2020 is [[Why VHDL for the R32V2020|written in VHDL]].
 * R32V2020 is intended to be [[Target Hardware|implemented in an FPGA]].
 * R32V2020 is '''not''' a [https://en.wikipedia.org/wiki/Von_Neumann_architecture Von Neumann architecture] so it may be unfamiliar at first glance.
+** Attempts to avoid the [https://en.wikipedia.org/wiki/Von_Neumann_architecture#Von_Neumann_bottleneck Von Neumann bottleneck]
 
 = Details =
 
