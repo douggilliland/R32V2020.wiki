@@ -1,7 +1,6 @@
 = Resources (EP4) =
-
+== Character ROM is in logic ==
 * Total logic elements	807 / 6,272 ( 13 % )
-** Character ROM is in logic
 * Total registers	23
 * Total pins	50 / 92 ( 54 % )
 * Total memory bits	16,384 / 276,480 ( 6 % )
