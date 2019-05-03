@@ -81,7 +81,7 @@
 * Auto-increment after Instruction is read
 * Directly accesses BlockRAM attached to Instruction Address space address bits
 
-= Fit =
+= Resources =
 
 Total logic elements	664 / $6000 ( ~10 % )
 Total registers	512
