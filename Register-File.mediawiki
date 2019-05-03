@@ -80,3 +80,11 @@
 * Reset to 0x0000 at power up and reset
 * Auto-increment after Instruction is read
 * Directly accesses BlockRAM attached to Instruction Address space address bits
+
+= Fit =
+
+Total logic elements	664 / $6000 ( ~10 % )
+Total registers	512
+Total memory bits	0 / 2,810,880 ( 0 % )
+Embedded Multiplier 9-bit elements	0 / 400 ( 0 % )
+Total PLLs	0 / 4 ( 0 % )
