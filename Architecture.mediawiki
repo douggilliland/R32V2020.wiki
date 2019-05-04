@@ -9,7 +9,7 @@
 * Peripheral space can be byte-word-long values
 * Small [[Opcode set]]
 * [[Register File]]
-** Condition Code Register
+** [[Condition Code Register]]
 * [[Arithmetic Logic Unit (ALU)]]
 ** [[ALU Arithmetic operations]]
 ** [[ALU Logical operations]]
