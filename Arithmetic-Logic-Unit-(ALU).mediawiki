@@ -1,3 +1,11 @@
 * [[ALU Arithmetic operations]]
 * [[ALU Logical operations]]
 * [[Shift/Rotate operations]]
+
+= Resources =
+
+* Total logic elements	189 / 6,272 ( 3 % )
+* Total registers	0
+* Total memory bits	0 / 276,480 ( 0 % )
+* Embedded Multiplier 9-bit elements	0 / 30 ( 0 % )
+* Total PLLs	0 / 2 ( 0 % )
