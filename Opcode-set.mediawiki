@@ -1,4 +1,4 @@
-= As small as possible opcode set =
+= As small as useful opcode set =
 
 * Opcodes managed via spreadsheet
 ** [https://github.com/douggilliland/R32V2020/tree/master/Architecture/OpCodes Stored here]
