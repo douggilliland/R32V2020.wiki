@@ -44,7 +44,7 @@
 
 === r3 - Condition Code Register ===
 
-* Bit field that represents the result of an operation
+* Bit field that represents the result of an ALU operation
 ** d0 (LSB) = Result of operation was Equal to Zero
 *** Used by BEZ opcode
 ** d1 = Result of operation was Equal to One
