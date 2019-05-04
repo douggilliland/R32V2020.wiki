@@ -7,6 +7,8 @@
 
 == General Purpose Registers ==
 
+* There are eight registers
+
 === r8-r15 are General Purpose registers ===
 
 == Specialized Registers ==
