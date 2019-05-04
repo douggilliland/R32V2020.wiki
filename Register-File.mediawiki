@@ -7,7 +7,7 @@
 
 == General Purpose Registers ==
 
-* r8-r15 are General Purpose registers
+=== r8-r15 are General Purpose registers ===
 
 == Specialized Registers ==
 
