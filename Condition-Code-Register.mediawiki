@@ -1,0 +1,29 @@
+= r3 - Condition Code Register =
+
+r3 is a bit field that represents the result of an ALU operation
+
+== d0 (LSB) = Result of operation was Equal to Zero ==
+
+* Used by BEZ opcode
+
+== d1 = Result of operation was Equal to One ==
+
+* Used by BE1 opcode
+
+== d2 - Carry Set (ex: adds can overflow into the carry bit) ==
+
+* Used by BCS and BCC opcodes
+
+== d3 = Reached End of Stack Memory ==
+
+* Program exception
+
+== d4 = Reached End of Instruction Memory ==
+
+* Program exception
+
+== d5 = Reached End of Program Memory ==
+
+* Program exception
+
+== d6-d31 = Future Expansion ==
