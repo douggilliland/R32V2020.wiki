@@ -83,9 +83,17 @@
 * Auto-increment after Instruction is read
 * Directly accesses BlockRAM attached to Instruction Address space address bits
 
-= Resources =
+= Resources - Registers/Counters =
 
 * Total logic elements	594 / ~6000 ( ~10 % )
+* Total registers	416
+* Total memory bits	0 / 2,810,880 ( 0 % )
+* Embedded Multiplier 9-bit elements	0 / 400 ( 0 % )
+* Total PLLs	0 / 4 ( 0 % )
+
+= Resources - MUX_16x32 =
+
+* Total logic elements	321 / 6,272 ( 5 % )
 * Total registers	416
 * Total memory bits	0 / 2,810,880 ( 0 % )
 * Embedded Multiplier 9-bit elements	0 / 400 ( 0 % )
