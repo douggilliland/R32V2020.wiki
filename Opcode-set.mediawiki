@@ -5,3 +5,14 @@
 ** Common to both the VHDL instruction decoder and the software tools
 *** [[Instruction Decoder]]
 *** [[Software-Support|Software tools]]
+
+= Resources =
+
+== Opcode decoder ==
+
+* Combinatorial design
+** Total logic elements	49 / 6,272 ( < 1 % )
+** Total registers	0
+** Total memory bits	0 / 276,480 ( 0 % )
+** Embedded Multiplier 9-bit elements	0 / 30 ( 0 % )
+** Total PLLs	0 / 2 ( 0 % )
