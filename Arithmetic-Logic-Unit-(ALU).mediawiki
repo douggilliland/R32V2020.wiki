@@ -4,7 +4,7 @@
 
 = Resources =
 
-* Total logic elements	189 / 6,272 ( 3 % )
+* Total logic elements	277 / 114,480 ( < 1 % )
 * Total registers	0
 * Total memory bits	0 / 276,480 ( 0 % )
 * Embedded Multiplier 9-bit elements	0 / 30 ( 0 % )
