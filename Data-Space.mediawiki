@@ -2,7 +2,7 @@
 * Register-Data Space access only
 * 32-bit Data Space Pointer address register
 
-= Resources (256 locations x 32-bits =
+= Resources (256 locations x 32-bits) =
 
 * Total logic elements	0 / 6,272 ( 0 % )
 * Total registers	0
