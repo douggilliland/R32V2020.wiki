@@ -1,9 +1,12 @@
 * Flow control operates based on bits in the the [[Register-File#r3__Condition_Code_Register|Condition Code Register]]
 ** CCR bits are  set by [[ALU-Arithmetic-operations|arithmetic]] or [[ALU-Logical-operations|logical]] operations
 * Flow control is performed by several instructions
-** BEQ - Branch if the result of the last arithmetic or logical operation was equal to zero
+** BEZ - Branch if the result of the last arithmetic or logical operation was equal to zero
+** BE1 - Branch if the result of the last arithmetic or logical operation was equal to zero
 ** BCC - Branch if the carry is clear from the result of the last arithmetic or logical operation
+** BCC - Branch if overflow is set from the result of the last arithmetic or logical operation
 ** BCS - Branch if the carry is set from the result of the last arithmetic or logical operation
 ** BRA - Branch always - Relative to PC?
 ** JMP - Jump to address pointed to by a register
 ** JSR - Jump to subroutine
+** RTS - Return from subroutine
