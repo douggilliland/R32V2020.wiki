@@ -15,7 +15,10 @@
 ** [[ALU Logical operations]]
 ** [[Shift/Rotate operations]]
 * [[Flow control]]
+* [[Timing Controller]]
 * [[Big vs Little Endian]]
+
+
 = Ownership =
 
 * We all build on the shoulders of giants.
