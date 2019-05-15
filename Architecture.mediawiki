@@ -16,6 +16,7 @@
 ** [[Shift/Rotate operations]]
 * [[Flow control]]
 * [[Timing Controller]]
+* [[Instruction Pipeline]]
 * [[Big vs Little Endian]]
 
 
