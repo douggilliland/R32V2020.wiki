@@ -1,2 +1,13 @@
 [[https://raw.githubusercontent.com/douggilliland/R32V2020/master/Architecture/Architecture%20Specs/Instruction_Pipeline.png]]
 
+= Program Counter =
+
+= Instruction ROM =
+
+= Opcode Decoder =
+
+= Register File (in) =
+
+= ALU =
+
+= Register File (output
