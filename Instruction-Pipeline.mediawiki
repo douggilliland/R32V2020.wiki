@@ -1,0 +1,1 @@
+[https://raw.githubusercontent.com/douggilliland/R32V2020/master/Architecture/Architecture%20Specs/Instruction_Pipeline.png]
