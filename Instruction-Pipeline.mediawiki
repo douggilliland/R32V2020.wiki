@@ -13,7 +13,7 @@
 = Instruction ROM =
 
 * Instruction ROM is loaded with machine code
-** Assembler generates machine code and loads it into a .HEX file
+** [[Assembler]] generates machine code and loads it into a .HEX file
 ** .HEX file gets compiled with the FPGA and uploaded to the FPGA
 * Instruction ROM is implemented with on-chip memory inside the FPGA
 * The output of the Instruction ROM is the opcode for that address
