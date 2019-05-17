@@ -34,7 +34,7 @@
 * The ALU is used for Arithmetic, Logical and comparison operations
 * Not all instructions use the ALU
 
-= Register File (output)
+= Register File (output) =
 
 * There are two multiplexers on the output of the ALU which can select any one of the registers in the ALU
 * The two multiplexer outputs are routed to the two inputs of the ALU
