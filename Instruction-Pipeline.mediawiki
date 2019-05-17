@@ -6,6 +6,9 @@
 * The PC is most often just incremented after an opcode is fetched into the next stage
 * Sometimes a new PC value is loaded (various jumps)
 * PC is set to 0x00000000 at reset or power up
+* The PC needs a single clock "phase" to load or increment
+* The PC can be pre-incremented after the previous instruction is loaded into the later stages
+** This would require adjustment for branching
 
 = Instruction ROM =
 
