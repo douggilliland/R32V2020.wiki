@@ -1,13 +1,37 @@
 [[https://raw.githubusercontent.com/douggilliland/R32V2020/master/Architecture/Architecture%20Specs/Instruction_Pipeline.png]]
 
-= Program Counter =
+= Program Counter (PC) =
+
+* Increment/Load operations
+* The PC is most often just incremented after an opcode is fetched into the next stage
+* Sometimes a new PC value is loaded (various jumps)
+* PC is set to 0x00000000 at reset or power up
 
 = Instruction ROM =
 
+* Instruction ROM is loaded with machine code
+** Assembler generates machine code and loads it into a .HEX file
+** .HEX file gets compiled with the FPGA and uploaded to the FPGA
+* Instruction ROM is implemented with on-chip memory inside the FPGA
+* The output of the Instruction ROM is the opcode for that address
+
 = Opcode Decoder =
+
+* The opcode decoder translates the opcode bits into control lines for the opcodes
+* The control lines are used to select multiplexer inputs for the Register File input, ALU operation select, etc.
 
 = Register File (in) =
 
+* The input to the register file comes from the output of a multiplexer
+* When the operation is an ALU function the input comes from the ALU Output
+* When the operation is a Load from the Data, Stack or Peripheral spaces the input comes from those interfaces
+
 = ALU =
 
-= Register File (output
+* The ALU is used for Arithmetic, Logical and comparison operations
+* Not all instructions use the ALU
+
+= Register File (output)
+
+* There are two multiplexers on the output of the ALU which can select any one of the registers in the ALU
+* The two multiplexer outputs are routed to the two inputs of the ALU
