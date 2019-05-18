@@ -48,3 +48,12 @@
 
 * There are two multiplexers on the output of the ALU which can select any one of the registers in the ALU
 * The two multiplexer outputs are routed to the two inputs of the ALU
+
+= State Assignments =
+
+* State(0) = Clock Instruction ROM data (output) register
+* State(1) = 
+* State(2) = 
+* State(3) = 
+* State(4) = 
+* State(5) = Load/Increment the Program Counter
