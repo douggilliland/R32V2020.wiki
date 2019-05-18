@@ -10,6 +10,15 @@
 * The PC can be pre-incremented after the previous instruction is loaded into the later stages
 ** This would require adjustment for branching
 
+== PC Control Lines ==
+
+* clk - 50 MHz FPGA clock - count is held while not ld, clr, inc, or dec
+* ld - load 32-bit PC - from register file input mux
+* clr - not n_reset - async clears - at reset
+* inc - increment PC - from timing controller - State = S5
+** Since ld takes precedence over inc can always inc regardless since the counter will ignore inc in that case
+* dec - decrement PC - '0' (PC either gets loaded or incremented only)
+
 = Instruction ROM =
 
 * Instruction ROM is loaded with machine code
