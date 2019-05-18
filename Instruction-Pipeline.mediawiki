@@ -18,7 +18,6 @@
 * inc - increment PC - from timing controller - State = S5
 ** Since ld takes precedence over inc can always inc regardless since the counter will ignore inc in that case
 * dec - decrement PC - '0' (PC either gets loaded or incremented only)
-* [https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_ram_rom.pdf User Guide for RAM/ROM]
 
 = Instruction ROM =
 
@@ -27,6 +26,7 @@
 ** .HEX file gets compiled with the FPGA and uploaded to the FPGA
 * Instruction ROM is implemented with on-chip memory inside the FPGA
 * The output of the Instruction ROM is the opcode for that address
+* [https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/ug/ug_ram_rom.pdf User Guide for RAM/ROM]
 
 = Opcode Decoder =
 
