@@ -55,5 +55,5 @@
 * State(1) = 
 * State(2) = 
 * State(3) = 
-* State(4) = 
+* State(4) = Hold (HCF instruction) / Load [[Seven Segment Display]]
 * State(5) = Load/Increment the Program Counter
