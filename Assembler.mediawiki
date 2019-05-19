@@ -7,8 +7,9 @@ python assembler.py <path to assembly file> <path to instruction output file> <p
 
 == Run without a specified file ==
 
-<pre>C:\\GitHub\R32V2020\Assembler>c:\Python27\python.exe assembler.py
-Usage: python assembler.py <input assembly> <output binary></pre>
+<pre>python.exe assembler.py
+Usage: python assembler.py <input assembly> <output binary>
+ </pre>
 
 = Adding/Updating Ops  =
 Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` to add or change any operations.
@@ -17,7 +18,7 @@ Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv
 To run the "end-to-end" tests, from a bash prompt (e.g. Git BASH) run
 <pre>bash
 ./tests/run.sh
-</pre>
+ </pre>
 
 To run the unit tests, run `assemblerSpecs.py`
 
