@@ -6,3 +6,5 @@
 * Click in the data area
 * Manually type in the assembly opcode values
 * Edit to save as .HEX file
+
+[http://ridl.cfd.rit.edu/products/manuals/Altera/In-System%20Memory%20Content%20Editor/qts_qii53012.pdf In System Memory Content Editor user manual]
