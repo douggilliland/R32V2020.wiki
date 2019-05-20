@@ -11,4 +11,4 @@
 
 == Why do I see the design entity sld_hub:sld_hub_inst in my design? ==
 
-* The sld_hub entity is an interface controller between the JTAG pins on your device and the following Quartus® II features that use the JTAG pins:SignalTap II Logic AnalyzerIn-System Memory Content Editor
+* The sld_hub entity is an interface controller between the JTAG pins on your device and the following Quartus® II features that use the JTAG pins:SignalTap II Logic Analyzer/In-System Memory Content Editor
