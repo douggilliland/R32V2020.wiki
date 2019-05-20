@@ -13,7 +13,7 @@ To see the signals from your design, you need to:
 
 [https://www.youtube.com/watch?v=mFwuHhlp-8g YouTube Video SignalTap Tutorial] (6:42 long)
 
-== Edit Instruction ROM contents ==
+== Edit Instruction ROM contents (In-System Memory Editor) ==
 
 * Connect to card JTAG connector via BitBlaster cable
 * Select Hardware
