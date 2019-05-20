@@ -1,4 +1,4 @@
-= Download Instruction ROM contents via In-System Memory Content Editor =
+== Download Instruction ROM contents via In-System Memory Content Editor ==
 
 * Connect to card JTAG connector via BitBlaster cable
 * Select Hardware
@@ -9,6 +9,6 @@
 
 [http://ridl.cfd.rit.edu/products/manuals/Altera/In-System%20Memory%20Content%20Editor/qts_qii53012.pdf In System Memory Content Editor user manual]
 
-== Why do I see the design entity sld_hub:sld_hub_inst in my design? ==
+=== Why do I see the design entity sld_hub:sld_hub_inst in my design? ===
 
 * The sld_hub entity is an interface controller between the JTAG pins on your device and the following Quartus® II features that use the JTAG pins:SignalTap II Logic Analyzer/In-System Memory Content Editor
