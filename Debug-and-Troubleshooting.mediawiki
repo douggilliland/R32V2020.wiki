@@ -4,6 +4,13 @@ The SignalTap II Logic Analyzer allows you to probe signals inside of the fpga s
 
 * [https://engineering.purdue.edu/~ece437l/papers/SignalTapTutorial.pdf SignalTap II Logic Analyzer Tutorial]
 
+To see the signals from your design, you need to:
+
+# Hold nRST low on the board (S4 on the zrTech board).
+# Load the program into your RAM via the In-System Memory Editor
+# Click the “Run Analysis” button in the signal tap logic analyzer window (purple play button)
+# Release the nRST (S4 on the zrTech board). Your Design will operate on the memory and when the signal tap logic notices that your signals are no longer changing, it will stop the acquisition. You can view your signals by selecting the “Data” tab in the SignalTap II Logic Analyzer window.
+
 == Edit Instruction ROM contents ==
 
 * Connect to card JTAG connector via BitBlaster cable
