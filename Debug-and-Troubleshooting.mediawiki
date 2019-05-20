@@ -1,6 +1,6 @@
 = Download Instruction ROM contents via In-System Memory Content Editor =
 
-* Connect to card via BitBlaster cable at JTAG connector
+* Connect to card JTAG connector via BitBlaster cable
 * Select Hardware
 * Scan Chain - loads current Instruction ROM from the target
 * Click in the data area
