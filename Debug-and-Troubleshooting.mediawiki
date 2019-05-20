@@ -4,7 +4,7 @@ SignalTap is a logic analyzer built into Altera tools. From [https://engineering
 
 <blockquote>The SignalTap II Logic Analyzer allows you to probe signals inside of the fpga so you can view the waveforms.  This allows you to debug your hardware.  This is especially useful when you run into the situation where your mapped design works in simulation but not on the fpga.</blockquote>
 
-To see the signals from your design, you need to:
+To see the R32V2020 signals:
 
 # Hold nRST low on the board (S4 on the zrTech board).
 # Load the program into your RAM via the In-System Memory Editor
