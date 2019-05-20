@@ -1,4 +1,4 @@
-== Download Instruction ROM contents via In-System Memory Content Editor ==
+== Edit Instruction ROM contents via In-System Memory Content Editor ==
 
 * Connect to card JTAG connector via BitBlaster cable
 * Select Hardware
