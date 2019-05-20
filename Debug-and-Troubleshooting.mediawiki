@@ -1,6 +1,6 @@
-== SignalTap II Logic Analyzer ==
+== SignalTap Logic Analyzer ==
 
-From [https://engineering.purdue.edu/~ece437l/papers/SignalTapTutorial.pdf SignalTap II Logic Analyzer Tutorial]
+SignalTap is a logic analyzer built into Altera tools. From [https://engineering.purdue.edu/~ece437l/papers/SignalTapTutorial.pdf SignalTap II Logic Analyzer Tutorial]
 
 <blockquote>The SignalTap II Logic Analyzer allows you to probe signals inside of the fpga so you can view the waveforms.  This allows you to debug your hardware.  This is especially useful when you run into the situation where your mapped design works in simulation but not on the fpga.</blockquote>
 
