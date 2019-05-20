@@ -11,7 +11,7 @@ To see the signals from your design, you need to:
 # Click the “Run Analysis” button in the signal tap logic analyzer window (purple play button)
 # Release the nRST (S4 on the zrTech board). Your Design will operate on the memory and when the signal tap logic notices that your signals are no longer changing, it will stop the acquisition. You can view your signals by selecting the “Data” tab in the SignalTap II Logic Analyzer window.
 
-[Introduction to Using Signal Tap YouTube Video SignalTap Tutorial]
+[https://www.youtube.com/watch?v=mFwuHhlp-8g YouTube Video SignalTap Tutorial]
 
 == Edit Instruction ROM contents ==
 
