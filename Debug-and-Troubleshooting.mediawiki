@@ -12,3 +12,9 @@
 === Why do I see the design entity sld_hub:sld_hub_inst in my design? ===
 
 * The sld_hub entity is an interface controller between the JTAG pins on your device and the following Quartus® II features that use the JTAG pins:SignalTap II Logic Analyzer/In-System Memory Content Editor
+
+== 4 Hex Digit / Seven Segment Display ==
+
+* The zrTech card has a four digit seven segment display that can display hex values
+* Setting the upper two digits to the top 8 bits of the opcode and the lower two digits to the instruction address lower 8 bits
+* Can visually verify if program halts or jumps back to self
