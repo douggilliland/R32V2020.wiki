@@ -1,3 +1,7 @@
+== SignalTap II Logic Analyzer ==
+
+* [https://engineering.purdue.edu/~ece437l/papers/SignalTapTutorial.pdf SignalTap II Logic Analyzer Tutorial]
+
 == Edit Instruction ROM contents ==
 
 * Connect to card JTAG connector via BitBlaster cable
