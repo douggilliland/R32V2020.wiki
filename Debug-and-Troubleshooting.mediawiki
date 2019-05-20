@@ -18,3 +18,4 @@
 * The zrTech card has a four digit seven segment display that can display hex values
 * Setting the upper two digits to the top 8 bits of the opcode and the lower two digits to the instruction address lower 8 bits
 * Can verify visually if program halts or jumps back to self
+* This interface could be moved to any location to monitor 16-bits
