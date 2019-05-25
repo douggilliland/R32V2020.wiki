@@ -8,6 +8,12 @@
 * [[Example Code]] - Some code examples
 * [https://github.com/douggilliland/R32V2020/tree/master/VHDL/Programs Assembly language programs used in checkout]
 
+== Uploading Code ==
+
+* In Quartus, select the Instruction ROM
+* On Summary Screen, select "Yes, use this file for the memory content data" and select the instruction HEX file.
+* Compile and download the part
+
 == Ownership ==
 
 * We all stand on the shoulders of giants.
