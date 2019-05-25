@@ -14,6 +14,12 @@ Usage: python assembler.py <input assembly> <output binary>
 = Adding/Updating Ops  =
 Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` to add or change any operations.
 
+= Constants Code Gen =
+To generate the VHDL table of constants run
+<pre>
+python assembler.py --gen-constants
+</pre>
+
 = Running Tests =
 To run the "end-to-end" tests, from a bash prompt (e.g. Git BASH) run
 <pre>
