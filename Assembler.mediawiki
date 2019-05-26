@@ -2,8 +2,12 @@ The assembler allows easy updates to the opcodes by reading the opcode table eve
 
 = Running =
 <pre>
-python assembler.py <path to assembly file> <path to instruction output file> <path to data output file>
+python assembler.py <path to assembly file>
 </pre>
+
+* Creates file_ins.HEX and file_dat.HEX files
+** file_ins.HEX - Instruction ROM HEX file
+** file_dat.HEX - Data RAM HEX file
 
 == Run without a specified file ==
 
@@ -12,21 +16,23 @@ Usage: python assembler.py <input assembly> <output binary>
  </pre>
 
 = Adding/Updating Ops  =
-Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` to add or change any operations.
+
+* Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` to add or change any operations.
 
 = Constants Code Gen =
-To generate the VHDL table of constants run
+
+* To generate the VHDL table of constants run
 <pre>
 python assembler.py --gen-constants
 </pre>
 
 = Running Tests =
-To run the "end-to-end" tests, from a bash prompt (e.g. Git BASH) run
+* To run the "end-to-end" tests, from a bash prompt (e.g. Git BASH) run
 <pre>
 ./tests/run.sh
 </pre>
 
-To run the unit tests, run
+* To run the unit tests, run
 <pre>
 python assemblerSpecs.py
 </pre>
