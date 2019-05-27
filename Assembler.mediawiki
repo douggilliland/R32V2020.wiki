@@ -52,36 +52,53 @@ Usage: python assembler.py <input assembly>
 
 = VHDL Opcode Constants Generator =
 
-* The assembler contains a helper function to make an opcode table for the VHDL file
-** Helps keep the VHDL code in sync with the ops.csv file
+* The assembler contains a helper function to make an file with VHDL opcode CONSTANTs
+** This helps keep the VHDL code in sync with the ops.csv file
 * To generate the VHDL table of constants run
-<pre>
-python assembler.py --gen-constants
-</pre>
+<pre>python assembler.py --gen-constants
+ </pre>
 
 * Result is like:
 
 <pre>constant NOP : std_Logic_Vector(7 downto 0) := "00000000";
 constant HCF : std_Logic_Vector(7 downto 0) := "00000001";
-constant RES : std_Logic_Vector(7 downto 0) := "00000010";</pre>
+constant RES : std_Logic_Vector(7 downto 0) := "00000010";
+...</pre>
 
-= Running Tests =
+= Running Assembler Tests =
+
 * To run the "end-to-end" tests, from a bash prompt (e.g. Git BASH) run
 <pre>
 ./tests/run.sh
-</pre>
+ </pre>
 
 * To run the unit tests, run
 <pre>
 python assemblerSpecs.py
-</pre>
-
-* [[Assembler List Files]]
+ </pre>
 
 = Assembly Syntax =
 
 == Simple example ==
 
 <pre>label:
-  opc rD,rS2,rS1
+  ADS r10,r9,r8
  </pre>
+
+* Adds r8 plus r9 and stores the result in register r10
+* label is optional
+
+== Branch example ==
+
+<pre>label:
+  ADS r10,r9,r8
+  BRA label
+ </pre>
+
+* Same as previous example with a BRanch Always back to label
+
+== Data File Format ==
+
+* TBD
+
+* [[Assembler List Files]]
