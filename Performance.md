@@ -1,5 +1,7 @@
 # First Performance Test
 
+* Un-optimized instruction queue
+** Not yet a pipelined design
 * 6 Clocks per Instruction
 * 20 nS/clock
 * 120 nS / instruction
