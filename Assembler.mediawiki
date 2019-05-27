@@ -59,7 +59,7 @@ constant RES : std_Logic_Vector(7 downto 0) := "00000010";
 
 * Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` to add or change any operations.
 
-= ops.csv file =
+== ops.csv file ==
 
 * The assembler is table driven from the ops.csv file
 ** `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` file contains the opcode encoding (opcode bits and fields)
