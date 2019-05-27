@@ -22,11 +22,11 @@ Usage: python assembler.py <input assembly>
 = ops.csv file =
 
 * The assembler is table driven from the ops.csv file
-** ops.csv file contains the opcode encoding (opcode bits and fields)
+** `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` file contains the opcode encoding (opcode bits and fields)
 ** File is a subset (albeit not proper subset due to extra fields) of the opcode spreadsheet (R32V2020.xlsx)
 ** This allows opcodes to be created/changed/deleted without affecting the assembler
 
-== Fields in ops.csv ==
+== Fields in `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` ==
 
 <pre>Category,Form,Desciption,Opcode,D31,..,D00,,</pre>
 
