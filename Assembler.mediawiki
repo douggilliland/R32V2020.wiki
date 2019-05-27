@@ -21,10 +21,17 @@ Usage: python assembler.py <input assembly> <output binary>
 
 = Constants Code Gen =
 
+* The assembler contains a helper function to make an opcode table for the VHDL file
 * To generate the VHDL table of constants run
 <pre>
 python assembler.py --gen-constants
 </pre>
+
+* Result is like:
+
+<pre>constant NOP : std_Logic_Vector(7 downto 0) := "00000000";
+constant HCF : std_Logic_Vector(7 downto 0) := "00000001";
+constant RES : std_Logic_Vector(7 downto 0) := "00000010";</pre>
 
 = Running Tests =
 * To run the "end-to-end" tests, from a bash prompt (e.g. Git BASH) run
