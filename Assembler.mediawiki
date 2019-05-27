@@ -38,3 +38,11 @@ python assemblerSpecs.py
 </pre>
 
 * [[Assembler List Files]]
+
+= Assembly Syntax =
+
+== Simple example ==
+
+<pre>label:
+  opc rD,rS2,rS1
+ </pre>
