@@ -21,9 +21,34 @@ Usage: python assembler.py <input assembly>
 
 = ops.csv file =
 
-* The assembler is, in part, table driven from the ops.csv file
-** File contains the opcode encoding
+* The assembler is table driven from the ops.csv file
+** ops.csv file contains the opcode encoding (opcode bits and fields)
 ** File is a subset (albeit not proper subset due to extra fields) of the opcode spreadsheet (R32V2020.xlsx)
+** This allows opcodes to be created/changed/deleted without affecting the assembler
+
+== Fields in ops.csv ==
+
+<pre>Category,Form,Desciption,Opcode,D31,..,D00,,</pre>
+
+* Category is the text version of the first three bits of the opcode field
+** Not used by the assembler
+* Form is the encoding of the other field bits
+<pre>  'ADDR',
+  'ADDR_R7_DEST',
+  'BIN_CMP',
+  'BIN_DEST',
+  'IMM_DEST',
+  'NO_ARGS',
+  'R4_DEST',
+  'R5_DEST',
+  'R6_DEST',
+  'UN_DEST',
+  'BIN_R1_DEST',
+  'UN_R1_DEST',
+  'UN_R4_DEST',
+  'UN_R5_DEST',
+  'UN_R6_DEST'</pre>
+
 
 = VHDL Opcode Constants Generator =
 
