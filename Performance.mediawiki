@@ -1,11 +1,19 @@
-# First Performance Test
+= Design Status =
 
 * Un-optimized instruction queue
-* Not yet a pipelined design
+** Not yet a pipelined design
+* Using the card's 50 MHz oscillator (or is it 48 MHz with the zrTech card?)
+
+= Theoretical Performance =
+
 * 6 Clocks per Instruction
-* 20 nS/clock
+* 20 nS/clock (50 MHz)
 * 120 nS / instruction
 * 8.33 MIPs
 
--- 
+= Measured Performance =
+
+== First Performance Test ==
+* 60 clocks, 10 instructions, 1.2 uS
+
 <img src="https://user-images.githubusercontent.com/1524110/58422589-f230a200-8060-11e9-9e54-7effd69b2185.PNG"></img>
