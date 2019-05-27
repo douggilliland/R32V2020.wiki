@@ -23,3 +23,9 @@
 * Peripherals can be byte, short, or long sized
 * Byte devices connect to d0-d7
 * Short devices connect to d0-d15
+
+= Memory Map =
+
+* x0000-x07FF (2KB) - Video Screen Memory
+* x0800-x0FFF (2KB) - Keyboard
+* x1000-x17FF (2KB) - ACIA (UART)
