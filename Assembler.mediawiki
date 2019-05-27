@@ -19,9 +19,16 @@ Usage: python assembler.py <input assembly> <output binary>
 
 * Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` to add or change any operations.
 
-= Constants Code Gen =
+= ops.csv file =
+
+* The assembler is, in part, table driven from the ops.csv file
+** File contains the opcode encoding
+** File is a subset (albeit not proper subset due to extra fields) of the opcode spreadsheet (R32V2020.xlsx)
+
+= VHDL Opcode Constants Generator =
 
 * The assembler contains a helper function to make an opcode table for the VHDL file
+** Helps keep the VHDL code in sync with the ops.csv file
 * To generate the VHDL table of constants run
 <pre>
 python assembler.py --gen-constants
