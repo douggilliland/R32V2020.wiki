@@ -2,7 +2,7 @@ The assembler allows easy updates to the opcodes by reading the opcode table eve
 
 = Running the Assembler =
 <pre>
-python assembler.py <path to assembly file>
+python assembler.py <path_to_assembly_file.asm>
 </pre>
 
 * Creates file_ins.HEX and file_dat.HEX files
