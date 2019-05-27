@@ -26,7 +26,7 @@ Usage: python assembler.py <input assembly>
 ** File is a subset (albeit not proper subset due to extra fields) of the opcode spreadsheet (R32V2020.xlsx)
 ** This allows opcodes to be created/changed/deleted without affecting the assembler
 
-== Fields in `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` ==
+== Fields in `ops.csv` ==
 
 <pre>Category,Form,Desciption,Opcode,D31,..,D00,,</pre>
 
