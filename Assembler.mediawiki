@@ -54,6 +54,7 @@ Usage: python assembler.py <input assembly>
 
 * The assembler contains a helper function to make an file with VHDL opcode CONSTANTs
 ** This helps keep the VHDL code in sync with the ops.csv file
+* Used in OpCodeDecoder.vhd
 * To generate the VHDL table of constants run
 <pre>python assembler.py --gen-constants
  </pre>
