@@ -31,18 +31,6 @@ constant HCF : std_Logic_Vector(7 downto 0) := "00000001";
 constant RES : std_Logic_Vector(7 downto 0) := "00000010";
 ...</pre>
 
-= Running Assembler Tests =
-
-* To run the "end-to-end" tests, from a bash prompt (e.g. Git BASH) run
-<pre>
-./tests/run.sh
- </pre>
-
-* To run the unit tests, run
-<pre>
-python assemblerSpecs.py
- </pre>
-
 = Assembly Syntax =
 
 == Simple example ==
@@ -100,5 +88,18 @@ python assemblerSpecs.py
   'UN_R4_DEST',
   'UN_R5_DEST',
   'UN_R6_DEST'</pre>
+
+
+= Running Assembler Tests =
+
+* To run the "end-to-end" tests, from a bash prompt (e.g. Git BASH) run
+<pre>
+./tests/run.sh
+ </pre>
+
+* To run the unit tests, run
+<pre>
+python assemblerSpecs.py
+ </pre>
 
 * [[Assembler List Files]]
