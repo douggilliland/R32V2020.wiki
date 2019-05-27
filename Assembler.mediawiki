@@ -15,7 +15,7 @@ python assembler.py <path_to_assembly_file.asm>
 Usage: python assembler.py <input assembly>
  </pre>
 
-= VHDL Opcode Constants Generator =
+== VHDL Opcode Constants Generator ==
 
 * The assembler contains a helper function to make an file with VHDL opcode CONSTANTs
 ** This helps keep the VHDL code in sync with the ops.csv file
