@@ -15,7 +15,7 @@ python assembler.py <path_to_assembly_file.asm>
 Usage: python assembler.py <input assembly>
  </pre>
 
-= Adding/Updating Ops  =
+= Updating Opcodes  =
 
 * Modify `[https://github.com/douggilliland/R32V2020/blob/master/Assembler/ops.csv ops.csv]` to add or change any operations.
 
