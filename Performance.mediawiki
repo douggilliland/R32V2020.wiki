@@ -2,7 +2,8 @@
 
 * Un-optimized instruction queue
 ** Not yet a pipelined design
-* Using the card's 50 MHz oscillator (or is it 48 MHz with the zrTech card?)
+* Using the card's 50 MHz oscillator
+** 20 nS clock rate
 
 = Theoretical Performance =
 
