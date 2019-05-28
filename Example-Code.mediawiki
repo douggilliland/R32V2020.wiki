@@ -1,4 +1,11 @@
 = Some real-world application examples =
 
-* [[UART loopback Example]]
+== Screen Examples ==
+
+* [[Screen Clear Example]]
+* [{Write Character to Screen Example]]
 * [[ANSI Terminal Example]]
+
+== UART Examples ==
+
+* [[UART loopback Example]]
