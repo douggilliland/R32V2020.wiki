@@ -3,7 +3,7 @@
 == Screen Examples ==
 
 * [[Screen Clear Example]]
-* [{Write Character to Screen Example]]
+* [[Write Character to Screen Example]]
 * [[ANSI Terminal Example]]
 
 == UART Examples ==
