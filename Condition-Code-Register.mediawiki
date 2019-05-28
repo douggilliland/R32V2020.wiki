@@ -1,6 +1,8 @@
 = r3 - Condition Code Register =
 
-r3 is a bit field that represents the result of an ALU operation
+* r3 is the condition code register
+* Can only be affected by ALU operations
+* The CCR represents bits that represents the result of an ALU operation
 
 == d0 = Result of operation was Equal to Zero ==
 
