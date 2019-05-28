@@ -144,17 +144,17 @@ The opcode classes are:
 * Load register from a Data space
 * Size is short (16-bits)
 
-==== SDS ====
+==== SDS - Store Data Short ====
 
 * Store a register to the Data space
 * Size is short (16-bits)
 
-==== LDL ====
+==== LDL - Load Data Long ====
 
 * Load register from a Data space
 * Size is long (32-bits)
 
-==== SDL ====
+==== SDL - Store Data Long ====
 
 * Store a register to the Data space
 * Size is long (32-bits)
