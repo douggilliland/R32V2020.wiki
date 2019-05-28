@@ -1,7 +1,7 @@
-= r3 - Condition Code Register =
+= r3 - Condition Code Register (CCR) =
 
-* r3 is the condition code register
-* Can only be affected by ALU operations
+* r3 is the Condition Code Register (CCR)
+* The CCR can only be affected by the result of ALU operations
 * The CCR represents bits that represents the result of an ALU operation
 
 == d0 - Result of operation was Equal to Zero ==
@@ -14,26 +14,30 @@
 
 == d2 - Carry Set (ex: add overflowed into the carry bit) ==
 
-* Used by BCS opcodes
+* Used by BCS opcode
 
 == d3 - Carry Clear (ex: add did not overflow into the carry bit) ==
 
-* Used by BCC opcodes
+* Used by BCC opcode
 
 == d4 - Less than ==
 
 * True if rSrc1 < rSrc2
+* Used by the BLT opcode
 
 == d5 - Greater than  ==
 
 * True is rSrc1 > rSrc2
+* Used by the BGT opcode
 
 == d6 - Equal ==
 
 * True if rSrc1 = rSrc2
+* Used by the BEQ opcode
 
 == d7 - Not Equal ==
 
 * True if rSrc1 <> rSrc2
+* Used by the BNE opcode
 
-== d8 - Zero Value (0) ==
+== d8-d31 - Reserved - Zero Value (0) ==
