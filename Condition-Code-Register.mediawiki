@@ -34,4 +34,4 @@ r3 is a bit field that represents the result of an ALU operation
 
 * True if rSrc1 <> rSrc2
 
-== d8 - 0 ==
+== d8 - Zero Value (0) ==
