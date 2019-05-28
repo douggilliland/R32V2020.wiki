@@ -10,20 +10,28 @@ r3 is a bit field that represents the result of an ALU operation
 
 * Used by BE1 opcode
 
-== d2 - Carry Set (ex: adds can overflow into the carry bit) ==
+== d2 - Carry Set (ex: add overflowed into the carry bit) ==
 
-* Used by BCS and BCC opcodes
+* Used by BCS opcodes
 
-== d3 = Reached End of Stack Memory ==
+== d3 - Carry Clear (ex: add did not overflow into the carry bit) ==
 
-* Program exception
+* Used by BCC opcodes
 
-== d4 = Reached End of Instruction Memory ==
+== d4 - Less than ==
 
-* Program exception
+* True if rSrc1 < rSrc2
 
-== d5 = Reached End of Program Memory ==
+== d5 - Greater than  ==
 
-* Program exception
+* True is rSrc1 > rSrc2
 
-== d6-d31 = Future Expansion ==
+== d6 - Equal ==
+
+* True if rSrc1 = rSrc2
+
+== d7 - Not Equal ==
+
+* True if rSrc1 <> rSrc2
+
+== d8 - 0 ==
