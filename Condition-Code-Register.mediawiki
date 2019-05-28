@@ -4,11 +4,11 @@
 * Can only be affected by ALU operations
 * The CCR represents bits that represents the result of an ALU operation
 
-== d0 = Result of operation was Equal to Zero ==
+== d0 - Result of operation was Equal to Zero ==
 
 * Used by BEZ opcode
 
-== d1 = Result of operation was Equal to One ==
+== d1 - Result of operation was Equal to One ==
 
 * Used by BE1 opcode
 
