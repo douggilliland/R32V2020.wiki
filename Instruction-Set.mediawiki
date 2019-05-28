@@ -159,11 +159,28 @@ The opcode classes are:
 * Store a register to the Data space
 * Size is long (32-bits)
 
-LPB
-SPB
-LPS
-SPS
-LPL
-SPL
+==== LPB - Load Peripheral Byte ====
+
+* Load a byte from a peripheral into a register
+
+==== SPB - Store Peripheral Byte ====
+
+* Store a register to a peripheral - byte sized
+
+==== LPS - Load Peripheral Short ====
+
+* Load a short from a peripheral into a register
+
+==== SPS  - Store Peripheral Short ====
+
+* Store a register to a peripheral - short sized
+
+==== LPL Load Peripheral Long ====
+
+* Load a long from a peripheral into a register
+
+==== SPL  - Store Peripheral Long ====
+
+* Store a register to a peripheral - long sized
 
 
