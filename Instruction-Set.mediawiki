@@ -159,6 +159,8 @@ The opcode classes are:
 * Store a register to the Data space
 * Size is long (32-bits)
 
+=== Peripheral ==
+
 ==== LPB - Load Peripheral Byte ====
 
 * Load a byte from a peripheral into a register
@@ -183,4 +185,71 @@ The opcode classes are:
 
 * Store a register to a peripheral - long sized
 
+=== Stack Operations ===
 
+==== PSS - Push Stack ====
+
+* Push a register onto the stack
+* Stack grows up in addresses
+* Auto-increments the stack pointer after the push
+
+==== PUS - Pull Stack ====
+
+* Pull a value from the stack
+* Pre-decrements the stack pointer
+
+==== SSS - Store to Stack ====
+
+* Store a long register value to the address pointed to by the stack pointer
+* Doesn't auto-increment the stack pointer
+
+==== LSS - Load from Stack ====
+
+* Load a long from the address pointed to be the stack pointer
+
+=== Flow Control ===
+
+==== BRA - Branch Always ====
+
+* Unconditionally branches to an address
+* Address is a signed 24-bit relative branch value
+
+==== BCS - Branch if carry is set ====
+
+* Conditionally branches to an address if the CCR Carry Set bit is set to 1
+* Address is a signed 24-bit relative branch value
+
+==== BCC - Branch if carry is clear ====
+
+* Conditionally branches to an address if the CCR Carry Clear bit is set to 1
+* Address is a signed 24-bit relative branch value
+
+==== BEZ - Branch Equal to Zero ====
+
+* Conditionally branches to an address if the CCR Zero bit is set
+* Address is a signed 24-bit relative branch value
+
+==== BE1 - Branch Equal to One ====
+
+* Conditionally branches to an address if the CCR One value bit is set
+* Address is a signed 24-bit relative branch value
+
+==== BGT - Branch Greater Than ====
+
+* Conditionally branches to an address if the CCR Greater Than bit is set
+* Address is a signed 24-bit relative branch value
+
+==== BLT - Branch Less Than ====
+
+* Conditionally branches to an address if the CCR Less Than bit is set
+* Address is a signed 24-bit relative branch value
+
+==== BEQ - Branch Equal ====
+
+* Conditionally branches to an address if the Equal bit is set
+* Address is a signed 24-bit relative branch value
+
+==== BNE - Branch Not Equal ====
+
+* Conditionally branches to an address if the Not Equal bit is set
+* Address is a signed 24-bit relative branch value
