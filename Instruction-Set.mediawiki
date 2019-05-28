@@ -134,5 +134,36 @@ The opcode classes are:
 * Load register from a Data space
 * Size is byte
 
-==== x ====
+==== SDB - Store Data Byte ====
+
+* Store a register to the Data space
+* Size is byte
+
+==== LDS - Load Data Short ====
+
+* Load register from a Data space
+* Size is short (16-bits)
+
+==== SDS ====
+
+* Store a register to the Data space
+* Size is short (16-bits)
+
+==== LDL ====
+
+* Load register from a Data space
+* Size is long (32-bits)
+
+==== SDL ====
+
+* Store a register to the Data space
+* Size is long (32-bits)
+
+LPB
+SPB
+LPS
+SPS
+LPL
+SPL
+
 
