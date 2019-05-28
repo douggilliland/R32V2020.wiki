@@ -19,8 +19,12 @@
 <pre>
 ; starts with all registers initialized
 startLoop:
-  lri r8,0x1230      ; peripheral's status register address, held in r8 for loop
-  lri r9,0x1234      ; peripheral's data register address, held in r9 for loop
+  ADS r8,r0,r0       ; Clear r8
+  ADS r9,r0,r0       ; Clear r9
+  LIL r8,0x1230      ; peripheral's status register address, held in r8 for loop
+  LIL r9,0x1234      ; peripheral's data register address, held in r9 for loop
+  ADS r10,r0,r0       ; Clear r10
+  ADS r11,r0,r0       ; Clear r11
   lri r10,0x0001     ; bit to test for receive data present (1 = data is present in receiver)
   lri r11,0x0002     ; bit to test for transmit buffer empty (1 = transmitter ready to take data)
   add r5,r8,r0       ; transfers the contents of r8 into r5 (peripheral address register) (since r0 is always 0)
