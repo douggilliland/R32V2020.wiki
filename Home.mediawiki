@@ -24,6 +24,7 @@
 ** Grant Searle's [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project].
 ** Neil Crook's [https://github.com/nealcrook/multicomp6809 improvements to Multicomp].
 * The concepts in this RISC design are found in any Computer Architecture Design textbook.
+* [http://www.fpgacpu.org/papers/soc-gr0040-slides.pdf Nice slideshow on another FPGA RISC design]
 
 = Warning =
 
