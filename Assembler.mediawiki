@@ -53,6 +53,14 @@ constant RES : std_Logic_Vector(7 downto 0) := "00000010";
 
 == Data File Format ==
 
+=== Numerical constants ===
+
+<pre>
+nums1:  .LONG 0x12345678,0xffff00000,
+nums2:  .SHORT 0xff00,0x4321
+nums3:  .BYTE 0x55,0xde,0xbe,0xef,0x99
+</pre>
+
 === Strings ===
 
 <pre>hi: .string "I have a comment after" ; I am that comment
