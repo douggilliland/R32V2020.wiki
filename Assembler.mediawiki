@@ -53,7 +53,13 @@ constant RES : std_Logic_Vector(7 downto 0) := "00000010";
 
 == Data File Format ==
 
-* TBD
+=== Strings ===
+
+<pre>hi: .string "I have a comment after" ; I am that comment
+hi2: .string "Look out for ; character"
+empty: .string "foobar"
+empty2: .string "Programmers like to say \"Hello world\""
+empty3: .string "foobar,spameggs"</pre>
 
 = Updating Opcodes  =
 
