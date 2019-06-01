@@ -39,12 +39,29 @@
 * =1 if rSrc1 < rSrc2
 * Used by the BLT opcode
 * Affected by the CMP opcode
+* Shows order of comparison
+** branches to skip9
+
+<pre>skip8:
+	cmp	r1,r0		; test blt/bgt
+	bgt	failed		; should not take bgt
+	blt	skip9		; should take blt
+	bra	failed
+skip9:</pre>
 
 == d6 - Greater than  ==
 
 * =1 if rSrc1 > rSrc2
 * Used by the BGT opcode
 * Affected by the CMP opcode
+** branches to skip8
+
+<pre>skip7:
+	cmp	r0,r1		; test blt/bgt
+	blt	failed		; should not take blt
+	bgt	skip8		; should take bgt
+	bra	failed
+skip8:</pre>
 
 == d7 - Equal ==
 
