@@ -246,7 +246,7 @@ The opcode classes are:
 
 ==== BGT - Branch Greater Than ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d6__Greater_thanr CCR Greater Than bit] is set
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d6__Greater_than CCR Greater Than bit] is set
 * Address is a signed 24-bit relative branch value
 
 ==== BEQ - Branch Equal ====
