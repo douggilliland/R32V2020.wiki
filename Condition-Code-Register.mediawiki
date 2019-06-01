@@ -4,40 +4,58 @@
 * The CCR can only be affected by the result of ALU operations
 * The CCR represents bits that represents the result of an ALU operation
 
-== d0 - Result of operation was Equal to Zero ==
+== d0 - Equal to Zero Flag ==
 
-* Used by BEZ opcode
+* =1 if the result of last ALU operation was equal to 0x0
+* Used by BEZ conditional branch opcode
+* Affected by ADS, MUL, QRS, ORS, XRS, LS1, RS1, RS1, LR1, RR1, RA1, ENS opcodes
 
-== d1 - Result of operation was Equal to One ==
+== d1 - Equal to One Flag ==
 
-* Used by BE1 opcode
+* =1 if the result of last ALU operation was equal to 0x1
+* Used by BE1 conditional branch opcode
+* Affected by ADS, MUL, QRS, ORS, XRS, LS1, RS1, RS1, LR1, RR1, RA1, ENS opcodes
 
-== d2 - Carry Set (ex: add overflowed into the carry bit) ==
+== d2 - Not Equal to Zero Flag ==
 
-* Used by BCS opcode
+* =1 if the result of last ALU operation was not equal to 0x0
+* Used by BNZ opcode
+* Affected by ADS, MUL, QRS, ORS, XRS, LS1, RS1, RS1, LR1, RR1, RA1, ENS opcodes
 
-== d3 - Carry Clear (ex: add did not overflow into the carry bit) ==
+== d3 - Carry Clear Flag ==
 
+* =1 if the result of last ALU operation produced a carry
 * Used by BCC opcode
+* Affected by ADS operation
 
-== d4 - Less than ==
+== d4 - Carry Set ==
 
-* True if rSrc1 < rSrc2
+* =1 if the result of last ALU operation did not produce a carry
+* Used by BCS opcode
+* Affected by ADS operation
+
+== d5 - Less than ==
+
+* =1 if rSrc1 < rSrc2
 * Used by the BLT opcode
+* Affected by the CMP opcode
 
-== d5 - Greater than  ==
+== d6 - Greater than  ==
 
-* True is rSrc1 > rSrc2
+* =1 if rSrc1 > rSrc2
 * Used by the BGT opcode
+* Affected by the CMP opcode
 
-== d6 - Equal ==
+== d7 - Equal ==
 
-* True if rSrc1 = rSrc2
+* =1 if rSrc1 = rSrc2
 * Used by the BEQ opcode
+* Affected by the CMP opcode
 
-== d7 - Not Equal ==
+== d8 - Not Equal ==
 
-* True if rSrc1 <> rSrc2
+* =1 if rSrc1 <> rSrc2
 * Used by the BNE opcode
+* Affected by the CMP opcode
 
-== d8-d31 - Reserved - Zero Value (0) ==
+== d9-d31 - Reserved - Zero Value (0) ==
