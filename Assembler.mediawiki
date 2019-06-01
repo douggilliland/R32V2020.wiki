@@ -31,6 +31,12 @@ constant HCF : std_Logic_Vector(7 downto 0) := "00000001";
 constant RES : std_Logic_Vector(7 downto 0) := "00000010";
 ...</pre>
 
+===  Updating Opcodes ===
+
+* Update opcode.csv
+* Generate the VHDL table of constants (as above)
+* Replace the constants table inside the file OpCodeDecoder.vhd
+
 = Assembly Language Syntax =
 
 == Simple example ==
