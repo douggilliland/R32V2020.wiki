@@ -216,47 +216,45 @@ The opcode classes are:
 
 ==== BEZ - Branch Equal to Zero ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] Equal to Zero bit is set
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d0__Equal_to_Zero_Flag CCR Equal to Zero] bit is set
 * Address is a signed 24-bit relative branch value
 
 ==== BE1 - Branch Equal to One ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] One value bit is set
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d1__Equal_to_One_Flag CCR Equal to One value bit] is set
 * Address is a signed 24-bit relative branch value
 
 ==== BNZ - Branch if Not Zero ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] One value bit is set
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d2__Not_Equal_to_Zero_Flag CCR Not Zero value bit] is set
 * Address is a signed 24-bit relative branch value
 
 ==== BCC - Branch if carry is clear ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] Carry Clear bit is set to 1
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d3__Carry_Clear_Flag CCR Carry Clear bit] is set to 1
 * Address is a signed 24-bit relative branch value
 
 ==== BCS - Branch if carry is set ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] Carry Set bit is set to 1
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d4__Carry_Set CCR Carry Set bit] is set to 1
 * Address is a signed 24-bit relative branch value
 
 ==== BLT - Branch Less Than ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] Less Than bit is set
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d5__Less_than CCR Less Than bit] is set
 * Address is a signed 24-bit relative branch value
 
 ==== BGT - Branch Greater Than ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] Greater Than bit is set
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d6__Greater_thanr CCR Greater Than bit] is set
 * Address is a signed 24-bit relative branch value
 
 ==== BEQ - Branch Equal ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] 
- Equal bit is set
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d7__Equal CCR Equal bit] is set
 * Address is a signed 24-bit relative branch value
 
 ==== BNE - Branch Not Equal ====
 
-* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register CCR] 
- Not Equal bit is set
+* Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d8__Not_Equal CCR Not Equal bit] is set
 * Address is a signed 24-bit relative branch value
