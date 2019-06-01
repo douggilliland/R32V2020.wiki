@@ -214,16 +214,6 @@ The opcode classes are:
 * Unconditionally branches to an address
 * Address is a signed 24-bit relative branch value
 
-==== BCS - Branch if carry is set ====
-
-* Conditionally branches to an address if the CCR Carry Set bit is set to 1
-* Address is a signed 24-bit relative branch value
-
-==== BCC - Branch if carry is clear ====
-
-* Conditionally branches to an address if the CCR Carry Clear bit is set to 1
-* Address is a signed 24-bit relative branch value
-
 ==== BEZ - Branch Equal to Zero ====
 
 * Conditionally branches to an address if the CCR Zero bit is set
@@ -234,14 +224,29 @@ The opcode classes are:
 * Conditionally branches to an address if the CCR One value bit is set
 * Address is a signed 24-bit relative branch value
 
-==== BGT - Branch Greater Than ====
+==== BNZ - Branch if Not Zero ====
 
-* Conditionally branches to an address if the CCR Greater Than bit is set
+* Conditionally branches to an address if the CCR One value bit is set
+* Address is a signed 24-bit relative branch value
+
+==== BCC - Branch if carry is clear ====
+
+* Conditionally branches to an address if the CCR Carry Clear bit is set to 1
+* Address is a signed 24-bit relative branch value
+
+==== BCS - Branch if carry is set ====
+
+* Conditionally branches to an address if the CCR Carry Set bit is set to 1
 * Address is a signed 24-bit relative branch value
 
 ==== BLT - Branch Less Than ====
 
 * Conditionally branches to an address if the CCR Less Than bit is set
+* Address is a signed 24-bit relative branch value
+
+==== BGT - Branch Greater Than ====
+
+* Conditionally branches to an address if the CCR Greater Than bit is set
 * Address is a signed 24-bit relative branch value
 
 ==== BEQ - Branch Equal ====
