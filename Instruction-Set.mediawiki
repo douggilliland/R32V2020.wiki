@@ -212,11 +212,11 @@ The opcode classes are:
 ==== BRA - Branch Always ====
 
 * Unconditionally branches to an address
-* Address is a signed 24-bit relative branch value
+** Address is a signed 24-bit relative branch value
 
 ==== BEZ - Branch Equal to Zero ====
 
-* Conditionally branches to an address if the CCR Zero bit is set
+* Conditionally branches to an address if the CCR Equal to Zero bit is set
 * Address is a signed 24-bit relative branch value
 
 ==== BE1 - Branch Equal to One ====
