@@ -34,6 +34,6 @@ Constants written to OpCodeConstants.vhd
 * Copy and change name to new opcode
 * Take note of all VHDL files which use the similar opcode
 ** In this case, the following changed:
-*** OpCodeDecoder.vhd
+*** OpCodeDecoder.vhd (already fixed above)
 *** CCRControl.vhd
 *** RegisterFile.vhd
