@@ -19,23 +19,35 @@ The opcode classes are:
 
 === System Opcodes ===
 
-==== HCF - Halt and Catch Fire ====
-
-* Causes the PC to stay at the current address
-* Can only be cleared by a reset or power cycling of the target hardware
-
 ==== NOP - NO Operation ====
 
 * Performs a no operation
 * Does not change Condition Codes
 * Does not change the Register File contents (other than advancing the PC)
 * May end up being used prior to conditional branches as the pipelined is developed
+* Syntax
+<pre>
+  nop
+<pre>
+
+==== HCF - Halt and Catch Fire ====
+
+* Causes the PC to stay at the current address
+* Can only be cleared by a reset or power cycling of the target hardware
+* Syntax
+<pre>
+  hcf
+<pre>
 
 ==== RES - RESet the CPU ====
 
 * Resets the program counter to zero
 * Causes a pulse on the reset signal 
 * Has the same effect as pressing the reset line
+* Syntax
+<pre>
+  res
+<pre>
 
 === ALU Operations ===
 
@@ -44,67 +56,136 @@ The opcode classes are:
 * Add two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  ads r3,r2,r1
+  ; adds r1+r2 and stores in r3
+<pre>
 
 ==== MUL - MULtiply ====
 
 * Multiplies two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  mul r3,r2,r1
+  ; multiplies r1 * r2 and stores in r3
+<pre>
 
 ==== CMP - CoMPare ====
 
 * Compares two registers but does not store the result
 * The two registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  cmp r1,r2
+<pre>
 
 ==== ORS - OR and Store ====
 
 * Logical OR of two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  ors r3,r2,r1
+  ; Logical bit-wise OR of r1 OR r2 and stores in r3
+<pre>
 
 ==== ARS - And Registers Store ====
 
 * Logical AND of two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  ars r3,r2,r1
+  ; Logical bit-wise AND of r1 AND r2 and stores in r3
+<pre>
 
 ==== XRS - eXclusive-or Register Store ====
 
 * Logical Exclusive-OR of two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  xrs r3,r2,r1
+  ; Logical bit-wise Exclusive-OR of r1 OR r2 and stores in r3
+<pre>
 
 ==== LS1 - Left Shift by 1 ====
 
 * Shift register Left by 1 bit
-* r1 has the count (r1=1) - May eventually implement other register choices via barrel shifter
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  ls1 r2,r1
+  ; shift r1 left by 1 bit and stores in r3
+<pre>
+
+==== LS8 - Left Shift by 8 bits ====
+
+* Shift register Left by 8 bit
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  ls8 r2,r1
+  ; shift r1 left by 8 bits and stores in r3
+<pre>
 
 ==== RS1 - Right Shift by 1 ====
 
 * Shift register Right by 1 bit
-* r1 has the count (r1=1) - May eventually implement other register choices via barrel shifter
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  rs1 r2,r1
+  ; shift r1 right by 1 bit and stores in r3
+<pre>
+
+==== RS8 - Right Shift by 8 ====
+
+* Shift register Right by 8 bits
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  rs1 r2,r1
+  ; shift r1 right by 8 bits and stores in r3
+<pre>
 
 ==== LR1 - Left Rotate by 1 ====
 
 * Rotate register Left by 1 bit
-* r1 has the count (r1=1) - May eventually implement other register choices via barrel shifter
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  lr1 r2,r1
+  ; rotates r1 left by 1 bit and stores in r3
+<pre>
 
 ==== RR1 - Right Rotate by 1 ====
 
 * Rotate register Right by 1 bit
-* r1 has the count (r1=1) - May eventually implement other register choices via barrel shifter
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  rr1 r2,r1
+  ; rotates r1 right by 1 bit and stores in r3
+<pre>
 
 ==== RA1 - Right Arithmetic shift by 1 ====
 
 * Shift register Right by 1 bit
 * Most significant bit is duplicated (allows for signed math)
-* r1 has the count (r1=1) - May eventually implement other register choices via barrel shifter
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  ra1 r2,r1
+  ; shift r1 right by 1 bit and stores in r3
+<pre>
 
 ==== ENS - ENdian Swap ====
 
@@ -114,6 +195,11 @@ The opcode classes are:
 ** r[15..8] > r[23..16]
 ** r[7..0] > r[31..24]
 * Useful for taking byte data packed into the Data RAM and re-ordering it to write it out to a peripheral
+* Syntax
+<pre>
+  ens r2,r1
+  ; endian swap r1 and stores in r3
+<pre>
 
 === Immediate Operations  ===
 
@@ -121,16 +207,30 @@ The opcode classes are:
 
 * Takes the bottom 16-bits of the Instruction and puts it into the lower half of a register
 ** Does not affect the upper half of the register
+* Syntax
+<pre>
+  lil  r8,0x1234
+  lil  dataLabel.lower
+<pre>
 
 ==== LIU - Load Immediate Upper ====
 
 * Takes the bottom 16-bits of the Instruction and puts it into the upper half of a register
 ** Does not affect the lower half of the register
+* Syntax
+<pre>
+  liu  r8,0x1234
+  liu  dataLabel.upper
+<pre>
 
 ==== LIX - Load Immediate Extended ====
 
 * Takes the bottom 16-bits of the Instruction and puts it into the lower half of a register
 * Sign extends the most significant bit into the top 16-bits
+* Syntax
+<pre>
+  lix  r8,0x1234
+<pre>
 
 === Load/Store Operations ===
 
@@ -138,57 +238,105 @@ The opcode classes are:
 
 * Load register from a Data space
 * Size is byte
+* Syntax
+<pre>
+  ldb  r8
+<pre>
 
 ==== SDB - Store Data Byte ====
 
 * Store a register to the Data space
 * Size is byte
+* Syntax
+<pre>
+  sdb  r8
+<pre>
 
 ==== LDS - Load Data Short ====
 
 * Load register from a Data space
 * Size is short (16-bits)
+* Syntax
+<pre>
+  lds  r8
+<pre>
 
 ==== SDS - Store Data Short ====
 
 * Store a register to the Data space
 * Size is short (16-bits)
+* Syntax
+<pre>
+  sds  r8
+<pre>
 
 ==== LDL - Load Data Long ====
 
 * Load register from a Data space
 * Size is long (32-bits)
+* Syntax
+<pre>
+  ldl  r8
+<pre>
 
 ==== SDL - Store Data Long ====
 
 * Store a register to the Data space
 * Size is long (32-bits)
+* Syntax
+<pre>
+  sdl  r8
+<pre>
 
 === Peripheral ==
 
 ==== LPB - Load Peripheral Byte ====
 
 * Load a byte from a peripheral into a register
+* Syntax
+<pre>
+  lpb  r8
+<pre>
 
 ==== SPB - Store Peripheral Byte ====
 
 * Store a register to a peripheral - byte sized
+* Syntax
+<pre>
+  spb  r8
+<pre>
 
 ==== LPS - Load Peripheral Short ====
 
 * Load a short from a peripheral into a register
+* Syntax
+<pre>
+  lps  r8
+<pre>
 
 ==== SPS  - Store Peripheral Short ====
 
 * Store a register to a peripheral - short sized
+* Syntax
+<pre>
+  sps  r8
+<pre>
 
 ==== LPL Load Peripheral Long ====
 
 * Load a long from a peripheral into a register
+* Syntax
+<pre>
+  lpl  r8
+<pre>
 
 ==== SPL  - Store Peripheral Long ====
 
 * Store a register to a peripheral - long sized
+* Syntax
+<pre>
+  spl  r8
+<pre>
 
 === Stack Operations ===
 
@@ -197,20 +345,36 @@ The opcode classes are:
 * Push a register onto the stack
 * Stack grows up in addresses
 * Auto-increments the stack pointer after the push
+* Syntax
+<pre>
+  pss  r8
+<pre>
 
 ==== PUS - Pull Stack ====
 
 * Pull a value from the stack
 * Pre-decrements the stack pointer
+* Syntax
+<pre>
+  pus  r8
+<pre>
 
 ==== SSS - Store to Stack ====
 
 * Store a long register value to the address pointed to by the stack pointer
 * Doesn't auto-increment the stack pointer
+* Syntax
+<pre>
+  sss  r8
+<pre>
 
 ==== LSS - Load from Stack ====
 
 * Load a long from the address pointed to be the stack pointer
+* Syntax
+<pre>
+  lss  r8
+<pre>
 
 === Flow Control ===
 
@@ -218,48 +382,88 @@ The opcode classes are:
 
 * Unconditionally branches to an address
 ** Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  bra  label
+<pre>
 
 ==== BEZ - Branch Equal to Zero ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d0__Equal_to_Zero_Flag CCR Equal to Zero] bit is set
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  beq  label
+<pre>
 
 ==== BE1 - Branch Equal to One ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d1__Equal_to_One_Flag CCR Equal to One value bit] is set
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  be1  label
+<pre>
 
 ==== BNZ - Branch if Not Zero ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d2__Not_Equal_to_Zero_Flag CCR Not Zero value bit] is set
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  bnz  label
+<pre>
 
 ==== BCC - Branch if carry is clear ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d3__Carry_Clear_Flag CCR Carry Clear bit] is set to 1
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  bcc  label
+<pre>
 
 ==== BCS - Branch if carry is set ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d4__Carry_Set CCR Carry Set bit] is set to 1
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  bcs  label
+<pre>
 
 ==== BLT - Branch Less Than ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d5__Less_than CCR Less Than bit] is set
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  blt  label
+<pre>
 
 ==== BGT - Branch Greater Than ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d6__Greater_than CCR Greater Than bit] is set
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  bgt  label
+<pre>
 
 ==== BEQ - Branch Equal ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d7__Equal CCR Equal bit] is set
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  beq  label
+<pre>
 
 ==== BNE - Branch Not Equal ====
 
 * Conditionally branches to an address if the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register#d8__Not_Equal CCR Not Equal bit] is set
 * Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  bne  label
+<pre>
