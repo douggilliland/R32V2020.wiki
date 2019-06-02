@@ -28,7 +28,7 @@ The opcode classes are:
 * Syntax
 <pre>
   nop
-<pre>
+</pre>
 
 ==== HCF - Halt and Catch Fire ====
 
@@ -37,7 +37,7 @@ The opcode classes are:
 * Syntax
 <pre>
   hcf
-<pre>
+</pre>
 
 ==== RES - RESet the CPU ====
 
@@ -47,7 +47,7 @@ The opcode classes are:
 * Syntax
 <pre>
   res
-<pre>
+</pre>
 
 === ALU Operations ===
 
@@ -60,7 +60,7 @@ The opcode classes are:
 <pre>
   ads r3,r2,r1
   ; adds r1+r2 and stores in r3
-<pre>
+</pre>
 
 ==== MUL - MULtiply ====
 
@@ -71,7 +71,7 @@ The opcode classes are:
 <pre>
   mul r3,r2,r1
   ; multiplies r1 * r2 and stores in r3
-<pre>
+</pre>
 
 ==== CMP - CoMPare ====
 
@@ -81,7 +81,7 @@ The opcode classes are:
 * Syntax
 <pre>
   cmp r1,r2
-<pre>
+</pre>
 
 ==== ORS - OR and Store ====
 
@@ -92,7 +92,7 @@ The opcode classes are:
 <pre>
   ors r3,r2,r1
   ; Logical bit-wise OR of r1 OR r2 and stores in r3
-<pre>
+</pre>
 
 ==== ARS - And Registers Store ====
 
@@ -103,7 +103,7 @@ The opcode classes are:
 <pre>
   ars r3,r2,r1
   ; Logical bit-wise AND of r1 AND r2 and stores in r3
-<pre>
+</pre>
 
 ==== XRS - eXclusive-or Register Store ====
 
@@ -114,7 +114,7 @@ The opcode classes are:
 <pre>
   xrs r3,r2,r1
   ; Logical bit-wise Exclusive-OR of r1 OR r2 and stores in r3
-<pre>
+</pre>
 
 ==== LS1 - Left Shift by 1 ====
 
@@ -124,7 +124,7 @@ The opcode classes are:
 <pre>
   ls1 r2,r1
   ; shift r1 left by 1 bit and stores in r3
-<pre>
+</pre>
 
 ==== LS8 - Left Shift by 8 bits ====
 
@@ -144,7 +144,7 @@ The opcode classes are:
 <pre>
   rs1 r2,r1
   ; shift r1 right by 1 bit and stores in r3
-<pre>
+</pre>
 
 ==== RS8 - Right Shift by 8 ====
 
@@ -154,7 +154,7 @@ The opcode classes are:
 <pre>
   rs1 r2,r1
   ; shift r1 right by 8 bits and stores in r3
-<pre>
+</pre>
 
 ==== LR1 - Left Rotate by 1 ====
 
@@ -164,7 +164,7 @@ The opcode classes are:
 <pre>
   lr1 r2,r1
   ; rotates r1 left by 1 bit and stores in r3
-<pre>
+</pre>
 
 ==== RR1 - Right Rotate by 1 ====
 
@@ -174,7 +174,7 @@ The opcode classes are:
 <pre>
   rr1 r2,r1
   ; rotates r1 right by 1 bit and stores in r3
-<pre>
+</pre>
 
 ==== RA1 - Right Arithmetic shift by 1 ====
 
@@ -185,7 +185,7 @@ The opcode classes are:
 <pre>
   ra1 r2,r1
   ; shift r1 right by 1 bit and stores in r3
-<pre>
+</pre>
 
 ==== ENS - ENdian Swap ====
 
@@ -199,7 +199,7 @@ The opcode classes are:
 <pre>
   ens r2,r1
   ; endian swap r1 and stores in r3
-<pre>
+</pre>
 
 === Immediate Operations  ===
 
@@ -211,7 +211,7 @@ The opcode classes are:
 <pre>
   lil  r8,0x1234
   lil  dataLabel.lower
-<pre>
+</pre>
 
 ==== LIU - Load Immediate Upper ====
 
@@ -221,7 +221,7 @@ The opcode classes are:
 <pre>
   liu  r8,0x1234
   liu  dataLabel.upper
-<pre>
+</pre>
 
 ==== LIX - Load Immediate Extended ====
 
@@ -230,7 +230,7 @@ The opcode classes are:
 * Syntax
 <pre>
   lix  r8,0x1234
-<pre>
+</pre>
 
 === Load/Store Operations ===
 
@@ -241,7 +241,7 @@ The opcode classes are:
 * Syntax
 <pre>
   ldb  r8
-<pre>
+</pre>
 
 ==== SDB - Store Data Byte ====
 
@@ -250,7 +250,7 @@ The opcode classes are:
 * Syntax
 <pre>
   sdb  r8
-<pre>
+</pre>
 
 ==== LDS - Load Data Short ====
 
@@ -259,7 +259,7 @@ The opcode classes are:
 * Syntax
 <pre>
   lds  r8
-<pre>
+</pre>
 
 ==== SDS - Store Data Short ====
 
@@ -268,7 +268,7 @@ The opcode classes are:
 * Syntax
 <pre>
   sds  r8
-<pre>
+</pre>
 
 ==== LDL - Load Data Long ====
 
@@ -277,7 +277,7 @@ The opcode classes are:
 * Syntax
 <pre>
   ldl  r8
-<pre>
+</pre>
 
 ==== SDL - Store Data Long ====
 
@@ -286,7 +286,7 @@ The opcode classes are:
 * Syntax
 <pre>
   sdl  r8
-<pre>
+</pre>
 
 === Peripheral ==
 
@@ -296,7 +296,7 @@ The opcode classes are:
 * Syntax
 <pre>
   lpb  r8
-<pre>
+</pre>
 
 ==== SPB - Store Peripheral Byte ====
 
@@ -304,7 +304,7 @@ The opcode classes are:
 * Syntax
 <pre>
   spb  r8
-<pre>
+</pre>
 
 ==== LPS - Load Peripheral Short ====
 
@@ -312,7 +312,7 @@ The opcode classes are:
 * Syntax
 <pre>
   lps  r8
-<pre>
+</pre>
 
 ==== SPS  - Store Peripheral Short ====
 
@@ -320,7 +320,7 @@ The opcode classes are:
 * Syntax
 <pre>
   sps  r8
-<pre>
+</pre>
 
 ==== LPL Load Peripheral Long ====
 
@@ -328,7 +328,7 @@ The opcode classes are:
 * Syntax
 <pre>
   lpl  r8
-<pre>
+</pre>
 
 ==== SPL  - Store Peripheral Long ====
 
@@ -336,7 +336,7 @@ The opcode classes are:
 * Syntax
 <pre>
   spl  r8
-<pre>
+</pre>
 
 === Stack Operations ===
 
@@ -348,7 +348,7 @@ The opcode classes are:
 * Syntax
 <pre>
   pss  r8
-<pre>
+</pre>
 
 ==== PUS - Pull Stack ====
 
@@ -357,7 +357,7 @@ The opcode classes are:
 * Syntax
 <pre>
   pus  r8
-<pre>
+</pre>
 
 ==== SSS - Store to Stack ====
 
@@ -366,7 +366,7 @@ The opcode classes are:
 * Syntax
 <pre>
   sss  r8
-<pre>
+</pre>
 
 ==== LSS - Load from Stack ====
 
@@ -374,7 +374,7 @@ The opcode classes are:
 * Syntax
 <pre>
   lss  r8
-<pre>
+</pre>
 
 === Flow Control ===
 
@@ -385,7 +385,7 @@ The opcode classes are:
 * Syntax
 <pre>
   bra  label
-<pre>
+</pre>
 
 ==== BEZ - Branch Equal to Zero ====
 
@@ -394,7 +394,7 @@ The opcode classes are:
 * Syntax
 <pre>
   beq  label
-<pre>
+</pre>
 
 ==== BE1 - Branch Equal to One ====
 
@@ -403,7 +403,7 @@ The opcode classes are:
 * Syntax
 <pre>
   be1  label
-<pre>
+</pre>
 
 ==== BNZ - Branch if Not Zero ====
 
@@ -412,7 +412,7 @@ The opcode classes are:
 * Syntax
 <pre>
   bnz  label
-<pre>
+</pre>
 
 ==== BCC - Branch if carry is clear ====
 
@@ -421,7 +421,7 @@ The opcode classes are:
 * Syntax
 <pre>
   bcc  label
-<pre>
+</pre>
 
 ==== BCS - Branch if carry is set ====
 
@@ -430,7 +430,7 @@ The opcode classes are:
 * Syntax
 <pre>
   bcs  label
-<pre>
+</pre>
 
 ==== BLT - Branch Less Than ====
 
@@ -439,7 +439,7 @@ The opcode classes are:
 * Syntax
 <pre>
   blt  label
-<pre>
+</pre>
 
 ==== BGT - Branch Greater Than ====
 
@@ -448,7 +448,7 @@ The opcode classes are:
 * Syntax
 <pre>
   bgt  label
-<pre>
+</pre>
 
 ==== BEQ - Branch Equal ====
 
@@ -457,7 +457,7 @@ The opcode classes are:
 * Syntax
 <pre>
   beq  label
-<pre>
+</pre>
 
 ==== BNE - Branch Not Equal ====
 
@@ -466,4 +466,4 @@ The opcode classes are:
 * Syntax
 <pre>
   bne  label
-<pre>
+</pre>
