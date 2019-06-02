@@ -1,13 +1,17 @@
 = Example: Add LIX instruction =
 
-* Edit ops.csv file
-** Duplicate LIL and shift opcode table values
-*** This may break all past code since the .hex values will be changed for opcodes after the inserted opcode in that category
-*** In this case the LIX will be added after LIU so it won't break past code
+= Add opcode to ops.csv file =
+
+* Duplicate LIL and shift opcode table values
+** This may break all past code since the .hex values will be changed for opcodes after the inserted opcode in that category
+** In this case the LIX will be added after LIU so it won't break past code
 
 Immed	IMM_DEST	Load reg immediate extend	LIX	0	1	0	0	0	0	1	0
 
 * Save ops.csv file (as CSV file)
+
+= Create Opcode Constants File =
+
 * In assembler folder, run (per [https://github.com/douggilliland/R32V2020/wiki/Assembler#VHDL_Opcode_Constants_Generator this procedure]):
 <pre>
 python assembler.py --gen-constants
@@ -16,6 +20,7 @@ Result will be:
 <pre>
 Constants written to OpCodeConstants.vhd
 </pre>
+= Edit OpCodeConstants.vhd =
 * Open OpCodeConstants.vhd in editor
 * Copy all
 * Edit OpCodeDecoder.vhd
@@ -24,3 +29,11 @@ Constants written to OpCodeConstants.vhd
 ** If opcode affects writes to register, add to o_WrRegFile
 *** This example does, so added: Op_LIX = '1' or
 * Create Op_ function
+= Edit R32V2020.vhd =
+* Find similar group opcode
+* Copy and change name to new opcode
+* Take note of all VHDL files which use the similar opcode
+** In this case, the following changed:
+*** OpCodeDecoder.vhd
+*** CCRControl.vhd
+*** RegisterFile.vhd
