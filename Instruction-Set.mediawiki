@@ -134,7 +134,7 @@ The opcode classes are:
 <pre>
   ls8 r2,r1
   ; shift r1 left by 8 bits and stores in r3
-<pre>
+</pre>
 
 ==== RS1 - Right Shift by 1 ====
 
