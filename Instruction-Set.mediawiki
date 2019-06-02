@@ -127,6 +127,11 @@ The opcode classes are:
 * Takes the bottom 16-bits of the Instruction and puts it into the upper half of a register
 ** Does not affect the lower half of the register
 
+==== LIX - Load Immediate Extended ====
+
+* Takes the bottom 16-bits of the Instruction and puts it into the lower half of a register
+* Sign extends the most significant bit into the top 16-bits
+
 === Load/Store Operations ===
 
 ==== LDB - Load Data Byte ====
