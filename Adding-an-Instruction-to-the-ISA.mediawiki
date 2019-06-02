@@ -7,3 +7,9 @@
 
 Immed	IMM_DEST	Load reg immediate extend	LIX	0	1	0	0	0	0	1	0
 
+* Save ops.csv file (as CSV file)
+* In assembler folder, run (per [https://github.com/douggilliland/R32V2020/wiki/Assembler#VHDL_Opcode_Constants_Generator this procedure]):
+<pre>
+python assembler.py --gen-constants
+</pre>
+
