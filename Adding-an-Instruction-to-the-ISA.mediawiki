@@ -23,4 +23,4 @@ Constants written to OpCodeConstants.vhd
 ** Add opcode to entity
 ** If opcode affects writes to register, add to o_WrRegFile
 *** This example does, so added: Op_LIX = '1' or
-* Creat Op_ function
+* Create Op_ function
