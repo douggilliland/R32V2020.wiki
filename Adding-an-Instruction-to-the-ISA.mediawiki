@@ -1,0 +1,9 @@
+= Example: Add LIX instruction ==
+
+* Edit ops.csv file
+** Duplicate LIL and shift opcode table values
+*** This may break all past code since the .hex values will be changed for opcodes after the inserted opcode in that category
+*** In this case the LIX will be added after LIU so it won't break past code
+
+Immed	IMM_DEST	Load reg immediate extend	LIX	0	1	0	0	0	0	1	0
+
