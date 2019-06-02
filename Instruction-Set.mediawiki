@@ -322,7 +322,7 @@ The opcode classes are:
   sps  r8
 </pre>
 
-==== LPL Load Peripheral Long ====
+==== LPL - Load Peripheral Long ====
 
 * Load a long from a peripheral into a register
 * Syntax
