@@ -12,4 +12,15 @@ Immed	IMM_DEST	Load reg immediate extend	LIX	0	1	0	0	0	0	1	0
 <pre>
 python assembler.py --gen-constants
 </pre>
-
+Result will be:
+<pre>
+Constants written to OpCodeConstants.vhd
+</pre>
+* Open OpCodeConstants.vhd in editor
+* Copy all
+* Edit OpCodeDecoder.vhd
+** Find constants section and replace by Pasting the new constants table
+** Add opcode to entity
+** If opcode affects writes to register, add to o_WrRegFile
+*** This example does, so added: Op_LIX = '1' or
+* Creat Op_ function
