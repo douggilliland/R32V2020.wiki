@@ -288,7 +288,7 @@ The opcode classes are:
   sdl  r8
 </pre>
 
-=== Peripheral ==
+=== Peripheral Operations ===
 
 ==== LPB - Load Peripheral Byte ====
 
