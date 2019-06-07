@@ -467,3 +467,19 @@ The opcode classes are:
 <pre>
   bne  label
 </pre>
+
+==== BSR - Branch Subroutine ====
+
+* Branches to a subroutine address
+* Address is a signed 24-bit relative branch value
+* Syntax
+<pre>
+  bsr  label
+</pre>
+
+* To return form the subroutine, execute:
+<pre>
+  pus  r7
+</pre>
+
+
