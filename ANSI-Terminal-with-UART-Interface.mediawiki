@@ -1,8 +1,10 @@
 == Description ==
 
-The ANSI terminal is an FPGA implementation of an ANSI display. The original design was created by [http://searle.hostei.com/grant/Multicomp/ Grant Searle's Multicomp project]. The display has hardware cursor support and displays 80 characters per row times 25 rows of characters.
+The ANSI terminal is an FPGA implementation of an ANSI display. The original design was created for [http://searle.hostei.com/grant/Multicomp/ Grant Searle's Multicomp project]. The display has hardware cursor support and displays 80 characters per row times 25 rows of characters.
+
+The R32V2020 implementation removes the PS/2 keyboard which had UK key mappings.
 
 == Interface ==
 
-The interface to the display is a 6850 ACIA (UART) interface. This interface consists of two memory mapped 8-bit ports. 
+The interface to the ANSI terminal is a [http://www.swtpc.com/mholley/Notebook/Hardware_ACIA.pdf 6850 ACIA] (UART) interface. This interface consists of two memory mapped 8-bit ports - one status/control port and the data port. 
 
