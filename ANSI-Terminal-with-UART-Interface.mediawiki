@@ -1,6 +1,6 @@
 == Description ==
 
-The ANSI terminal is an FPGA implementation of an ANSI display. The original design was created by Grant Searle for his Multicomp project. The display has hardware cursor support and displays 80 characters per row times 25 rows of characters.
+The ANSI terminal is an FPGA implementation of an ANSI display. The original design was created by [http://searle.hostei.com/grant/Multicomp/ Grant Searle's Multicomp project]. The display has hardware cursor support and displays 80 characters per row times 25 rows of characters.
 
 == Interface ==
 
