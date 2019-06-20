@@ -1,6 +1,10 @@
 == Description ==
 
-The ANSI terminal is an FPGA implementation of an ANSI display. The original design was created for [http://searle.hostei.com/grant/Multicomp/ Grant Searle's Multicomp project]. The display has hardware cursor support and displays 80 characters per row times 25 rows of characters.
+The ANSI terminal is an FPGA implementation of an ANSI display. The original design was created for [http://searle.hostei.com/grant/Multicomp/ Grant Searle's Multicomp project]. 
+
+The terminal implements a subset of [http://ascii-table.com/ansi-escape-sequences-vt-100.php ANSI Escape codes].
+
+The display has hardware cursor support and displays 80 characters per row times 25 rows of characters.
 
 The R32V2020 implementation removes the PS/2 keyboard which had UK key mappings.
 
