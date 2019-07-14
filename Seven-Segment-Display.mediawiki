@@ -1,7 +1,8 @@
 Used for debugging/troubleshooting
 
-* Top 2 digits are OpCode
-* Bottom 2 digits are Instruction Address
+* Some cards have four seven segment digit displays
+* Other cards have eight seven segment digit displays
+** A4-CE6 and A4-CE10 cards have eight digits
 
 === Sample Code ===
 
