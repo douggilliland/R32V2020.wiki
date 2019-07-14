@@ -1,4 +1,5 @@
 == Music Notes ==
 
-* Music/Note works with speakers.
-* Many cards have buzzers.
+* Music/Note works with speakers
+* Many cards have buzzers
+* A4-CE6 and A4-CE10 cards have speakers so the buzzers don't work
