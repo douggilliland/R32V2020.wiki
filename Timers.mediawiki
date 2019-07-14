@@ -57,3 +57,20 @@ loop_delay_mS:
 	pull	r9
 	pull	PC
 </pre>
+
+==== CPU Cycle Counter ====
+
+<pre>
+;
+; readCPUCycleCounter
+; return CPU cycle counter in r8
+; Useful function for counting the number of CPU cycles it take to do something
+;
+
+readCPUCycleCounter:
+	push	PAR
+	lix		PAR,0x3803		; address of the uSec counter
+	lpl		r8				; read the peripheral counter into r8
+	pull	PAR
+	pull	PC
+</pre>
