@@ -16,8 +16,9 @@
 ** VGA - two versions
 *** [[Memory Mapped Display|Memory Mapped, 64 columns by 32 rows, SVGA resolution]]
 *** [[ANSI Terminal with UART Interface]] (6850 ACIA interface)
-** (4) Buttons
+** (4) PushButton switches and (8) DIP switches
 ** (4) LEDs
+** (12) Ring LEDs
 ** Sound Generation via Buzzer
 *** 128 Tones
 **** Expanding to Grand Piano scale
