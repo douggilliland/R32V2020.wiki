@@ -34,8 +34,8 @@
 
 * x0000-x07FF (2KB) - [[Memory Mapped Display]] (V001)
 * x0000-x07FF (2KB) - [[ANSI Terminal with UART Interface]] (V002)
-* x0800-x0FFF (2KB) - [[Keyboard Data]]
-* x1000-x17FF (2KB) - [[Keyboard Status]]
+* x0800-x0FFF (2KB) - [[PS/2 Keyboard]] Data
+* x1000-x17FF (2KB) - [[PS/2 Keyboard]] Status
 * x1800-x1FFF (2KB) - [[ACIA (UART)]]
 * x2000-x28FF (2KB) - [[Pushbutton Switches]]
 * x2800-x2FFF (2KB) - [[Individual LEDs]]
