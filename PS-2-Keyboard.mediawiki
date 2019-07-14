@@ -15,7 +15,7 @@
 * d31..d7 = 0
 * d6..d0 - Data from keyboard
 
-==== Sample Code ===
+=== Sample Code ===
 
 ==== Wait for a character from the PS/2 keyboard ====
 
