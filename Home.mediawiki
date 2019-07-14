@@ -10,7 +10,7 @@
 
 * [[Architecture]] - R32V2020 architecture.
 * [[Instruction Set]]
-** [[https://github.com/douggilliland/R32V2020/blob/master/Assembler/R32V2020_Reference_Card.pdf Programmer's Reference Card]
+** [https://github.com/douggilliland/R32V2020/blob/master/Assembler/R32V2020_Reference_Card.pdf Programmer's Reference Card]
 * [[Target Hardware]] - FPGA Resource Requirements
 ** [[Resource requirements]]
 ** [[Porting to other FPGAs|Porting R32V2020 to other FPGAs]].
