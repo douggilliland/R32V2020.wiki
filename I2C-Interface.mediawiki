@@ -4,6 +4,8 @@
 
 === Sample Code ===
 
+==== Write to I2C Data/Address Register ====
+
 <pre>
 ;
 ; write_I2C_Data_Address_Reg
@@ -19,6 +21,11 @@ write_I2C_Data_Address_Reg:
 	pull	PAR
 	pull	PC
 
+</pre>
+
+==== Read the I2C data into r8 register ====
+
+<pre>
 ;
 ; read_I2C_Data_Reg - Read I2C data into r8
 ;
@@ -34,6 +41,11 @@ read_I2C_Data_Reg:
 	pull	PAR
 	pull	PC
 	
+</pre>
+
+==== Write to I2C Control Register ====
+
+<pre>
 ;
 ; write_I2C_Ctrl_Reg
 ; Command Register (write):
@@ -52,6 +64,11 @@ write_I2C_Ctrl_Reg:
 	pull	PAR
 	pull	PC
 
+</pre>
+
+==== Wait for transfer to complete  ====
+
+<pre>
 ;
 ; i2c_ack - wait for transfer to complete
 ; Status Register (read):
