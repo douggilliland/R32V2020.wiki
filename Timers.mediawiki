@@ -1,11 +1,11 @@
 == Timer Unit ==
 
-There are multiple timers
+There are multiple timers in the Timer Unit.
 
-* PAR(2..0) = 000 - Elapsed Time Counter (FPGA clocks)
-* PAR(2..0) = 001 - Microsecond Counter
-* PAR(2..0) = 010 - Millisecond Counter
-* PAR(2..0) = 011 - CPU Cycle Counter
+* x3800 - Elapsed Time Counter (FPGA clocks)
+* x3801 - Microsecond Counter
+* x3802 - Millisecond Counter
+* x3803 - CPU Cycle Counter
 
 === Sample Code ===
 
