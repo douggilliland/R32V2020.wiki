@@ -1,5 +1,7 @@
 = R32V2020 Instruction Set =
 
+[https://github.com/douggilliland/R32V2020/blob/master/Assembler/R32V2020_Reference_Card.pdf Programmer's Reference Card]
+
 * All opcodes are 8-bits
 * There are seven opcode classes
 ** The opcode class is encoded in the top three bits of the instruction
