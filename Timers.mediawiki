@@ -2,9 +2,9 @@
 
 * There are multiple timers
 ** PAR(2..0) = 000 - Elapsed Time Counter (FPGA clocks)
-** PAR(2..0) = Microsecond Counter
-** PAR(2..0) = Millisecond Counter
-** PAR(2..0) = CPU Cycle Counter
+** PAR(2..0) = 001 - Microsecond Counter
+** PAR(2..0) = 010 - Millisecond Counter
+** PAR(2..0) = 011 - CPU Cycle Counter
 
 === Sample Code ===
 
