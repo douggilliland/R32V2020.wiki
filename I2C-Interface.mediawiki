@@ -16,7 +16,7 @@
 *** bit 7-1	= Holds the first seven address bits of the I2C slave device
 *** bit 0	= I2C 1:read/0:write bit
 
-===== Command Register (write) ====
+==== Command Register (write) ====
 
 ** bit 7-2	= Reserved
 ** bit 1-0	= 
