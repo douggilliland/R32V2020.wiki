@@ -7,8 +7,8 @@
 
 === Keyboard Status ===
 
-* 0x01 - Keyboard data present
-* 0x00 - Keyboard data not present
+* x01 - Keyboard data present
+* x00 - Keyboard data not present
 
 === Keyboard Data ===
 
