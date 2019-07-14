@@ -29,6 +29,7 @@
 * Peripherals can be byte, short, or long sized
 * Byte devices connect to d0-d7
 * Short devices connect to d0-d15
+* Long devices connect to d0-d31
 
 = Memory Map =
 
