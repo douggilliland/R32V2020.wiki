@@ -33,5 +33,14 @@
 = Memory Map =
 
 * x0000-x07FF (2KB) - Video Screen Memory
-* x0800-x0FFF (2KB) - Keyboard
-* x1000-x17FF (2KB) - ACIA (UART)
+* x0800-x0FFF (2KB) - Keyboard Data
+* x1000-x17FF (2KB) - Keyboard Statys
+* x1800-x1FFF (2KB) - ACIA (UART)
+* x2000-x28FF (2KB) - Pushbutton Switches
+* x2800-x2FFF (2KB) - Individual LEDs
+* x3000-x37FF (2KB) - Seven Segment Display
+* 038FF-x3FFF (2KB) - Timers
+* x4000-x47FF (2KB) - Music/Note
+* x4800-x4FFF (2KB) - LED Ring
+* x5000-x57FF (2KB) - I/O Latch
+* x5800-x5FFF (2KB) - I2C Address
