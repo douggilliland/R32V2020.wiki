@@ -11,18 +11,18 @@
 *** 50 MHz clock
 *** 66 of 1K BlockRAM
 ** USB-Serial Interface
-*** ACIA (UART interface)
-** PS/2 keyboard
+*** [[ACIA (UART)]]
+** [[PS/2 Keyboard]]
 ** VGA - two versions
 *** [[Memory Mapped Display|Memory Mapped, 64 columns by 32 rows, SVGA resolution]]
 *** [[ANSI Terminal with UART Interface]] (6850 ACIA interface)
-** (4) PushButton switches and (8) DIP switches
-** (4) LEDs
-** (12) Ring LEDs
-** Sound Generation via Buzzer
+** (4) [[Pushbutton Switches]] and (8) DIP switches
+** (4) [[Individual LEDs]]
+** (12) [[LED Ring]]
+** [[Music/Note]] Generation via Buzzer
 *** 128 Tones
 **** Expanding to Grand Piano scale
-** 4 digit, 7 segment display
+** [[Seven Segment Display]]
 *** Could be routed for debugging purposes
 
 = Peripheral Data Sizes =
