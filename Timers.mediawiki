@@ -74,3 +74,19 @@ readCPUCycleCounter:
 	pull	PAR
 	pull	PC
 </pre>
+
+==== Elapsed Time Counter ====
+
+<pre>
+;
+; readElapsedTimeCounter
+; return timer count in r8
+;
+
+readElapsedTimeCounter:
+	push	PAR
+	lix	PAR,0x3800	; address of the uSec counter
+	lpl	r8		; read the peripheral counter into r8
+	pull	PAR
+	pull	PC
+</pre>
