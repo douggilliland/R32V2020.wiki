@@ -11,8 +11,8 @@
 
 writeDIGIO:
 	push	PAR
-	lix		PAR,0x5000	; 8-bit Digital Output port
-	spl		r8			; Output bit
+	lix	PAR,0x5000	; 8-bit Digital Output port
+	spl	r8			; Output bit
 	pull	PAR
 	pull	PC
 </pre>
