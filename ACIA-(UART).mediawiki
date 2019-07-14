@@ -76,11 +76,11 @@ waitUartRxStat:
 	pull	PAR
 	pull	PC
 
-<pre>
+</pre>
 
 ==== Put a character to the ACIA ====
 
-</pre>
+<pre>
 ;
 ; putCharToUART - Put a character to the UART
 ; passed character in r8 is sent out the UART
