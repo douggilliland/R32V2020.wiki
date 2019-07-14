@@ -24,6 +24,7 @@
 **** Expanding to Grand Piano scale
 ** [[Seven Segment Display]]
 *** Could be routed for debugging purposes
+** [[I2C Interface]]
 
 = Peripheral Data Sizes =
 
