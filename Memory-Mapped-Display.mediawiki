@@ -1,4 +1,4 @@
-= Memory Mapped Display =
+= Description =
 
 * 2KB memory space
 * 64 characters per row
