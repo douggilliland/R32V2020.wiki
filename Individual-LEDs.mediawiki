@@ -1,1 +1,7 @@
 == Individual LEDs ==
+
+* d7..d5 = Unused
+* d4 - Buzzer
+** 0 = Buzzer off
+** 1 = Buzzer on
+* d3..d0 - Individual LEDs
