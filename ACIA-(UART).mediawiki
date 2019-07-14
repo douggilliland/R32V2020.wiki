@@ -34,3 +34,20 @@
 * d7 = IRQ - Interrupt Request
 ** 1 = Interrupt present
 ** 0 = Interrupt was not present
+
+=== Control Register ===
+
+* d0-d4 - Not used
+* d6..d5 = Transmitter Control
+** 00 = RTS = Low Transmitting Interrupt Disabled (TIE)
+** 01 = RTS = Low Transmitting Enabled (TIE)
+** 10 = RTS = High Transmitting Interrupt Disabled (TIE)
+** 11 = RTS = Low Transmitting Interrupt Disabled and transmitting Break level on Transmit data out (TIE)
+* d7 = Receiver Interrupt Enable
+** 1 = Enable interrupts
+** 0 = Cleared by Receiver Data Register
+
+=== Hardware Handshake - RTS ===
+
+* RTS is asserted when there are 8 characters in the receive buffer
+* RTS is deasserted when there are 2 characters in the receive buffer
