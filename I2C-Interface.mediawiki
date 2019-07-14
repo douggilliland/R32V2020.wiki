@@ -1,0 +1,3 @@
+== I2C Interface ==
+
+* Based on the I2C design from [https://github.com/mvvproject/ReVerSE-U16|ReVerSE-U16 project]
