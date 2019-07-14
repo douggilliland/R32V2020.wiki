@@ -52,8 +52,11 @@
 * RTS is asserted when there are 8 characters in the receive buffer
 * RTS is deasserted when there are 2 characters in the receive buffer
 
-<pre>
-;
+=== Sample Code ===
+
+==== Wait for a character from the ACIA and read it ====
+
+<pre>;
 ; waitGetCharFromUART
 ; returns character received in r8
 ; function is blocking until a character is received from the UART
@@ -71,6 +74,11 @@ waitUartRxStat:
 	pull	PAR
 	pull	PC
 
+<pre>
+
+==== Put a character to the ACIA ====
+
+</pre>
 ;
 ; putCharToUART - Put a character to the UART
 ; passed character in r8 is sent out the UART
