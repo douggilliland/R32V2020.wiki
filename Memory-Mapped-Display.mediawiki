@@ -1,3 +1,9 @@
+= Memory Mapped Display =
+
+* 2KB memory space
+* 64 characters per row
+* 32 rows
+
 = Resources (EP4) =
 
 == Implemented as Character ROM in logic ==
