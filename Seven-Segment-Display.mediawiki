@@ -1,4 +1,4 @@
-Used for debugging/troubleshooting
+== Seven Segment Displays ==
 
 * Some cards have four seven segment digit displays
 * Other cards have eight seven segment digit displays
