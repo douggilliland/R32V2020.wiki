@@ -13,7 +13,7 @@
 * [[Target Hardware]] - FPGA Resource Requirements
 ** [[Resource requirements]]
 ** [[Porting to other FPGAs|Porting R32V2020 to other FPGAs]].
-* [[Peripheral Interfaces]] - Peripheral IP that was developed under [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project] and other projects.
+* [[Peripheral Interfaces]] - Peripheral IP that was developed under [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project], [https://github.com/mvvproject/ReVerSE-U16 ReVerSE-16 project] and other projects.
 * [[Software Support]] - R32V2020 Software Support document(s).
 ** [[Assembler]]
 * [[Adding an Instruction to the ISA]]
