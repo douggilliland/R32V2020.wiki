@@ -2,6 +2,8 @@
 
 * Based on the I2C design from the [https://github.com/mvvproject/ReVerSE-U16 ReVerSE-U16 project]
 
+=== Sample Code ===
+
 <pre>
 ;
 ; write_I2C_Data_Address_Reg
