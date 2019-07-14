@@ -4,6 +4,11 @@
 ** [https://github.com/mvvproject/ReVerSE-U16/tree/master/u16_zxpoly/rtl/i2c I2C VHDL source code]
 ** [https://github.com/mvvproject/ReVerSE-U16/blob/master/u16_zxpoly/loader/loader.asm ReVerSE-U16 Source code]
 
+=== R32V2020 - I2C Software Interface ===
+
+* x5800 - I2C Address/register
+* x5801 - I2C Control register
+
 === Sample Code ===
 
 ==== Write to I2C Data/Address Register ====
