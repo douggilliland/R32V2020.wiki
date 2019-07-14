@@ -1,6 +1,8 @@
 == I2C Interface ==
 
 * Based on the I2C design from the [https://github.com/mvvproject/ReVerSE-U16 ReVerSE-U16 project]
+** [https://github.com/mvvproject/ReVerSE-U16/tree/master/u16_zxpoly/rtl/i2c] - I2c VHDL source code
+** [https://github.com/mvvproject/ReVerSE-U16/blob/master/u16_zxpoly/loader/loader.asm] - ReVerSE-U16 Source code
 
 === Sample Code ===
 
