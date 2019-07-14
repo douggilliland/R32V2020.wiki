@@ -1,5 +1,7 @@
 == 6850 ACIA (UART) Interface ==
 
+=== Default Baud Rate ===
+
 * 115,200 baud default
 
 === Status/Data Address Select ===
