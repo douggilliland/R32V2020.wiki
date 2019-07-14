@@ -51,3 +51,47 @@
 
 * RTS is asserted when there are 8 characters in the receive buffer
 * RTS is deasserted when there are 2 characters in the receive buffer
+
+<pre>
+;
+; waitGetCharFromUART
+; returns character received in r8
+; function is blocking until a character is received from the UART
+;
+
+waitGetCharFromUART:
+	push	PAR
+	lix		PAR,0x1800	; UART Status
+waitUartRxStat:
+	lpl		r8			; Read Status into r8
+	and 	r8,r8,ONE
+	bez 	waitUartRxStat
+	lix 	PAR,0x1801
+	lpl		r8
+	pull	PAR
+	pull	PC
+
+;
+; putCharToUART - Put a character to the UART
+; passed character in r8 is sent out the UART
+; This function is blocking but that's not usually an issue
+;	since the Serial-USB interfaces is much faster than the Serial port
+;
+
+putCharToUART:
+	push	r9
+	push	PAR
+	push	r10
+	lix		r10,0x2
+	lix		PAR,0x1800	; UART Status
+waitUartTxStat:
+	lpl		r9			; Read Status into r9
+	and 	r9,r9,r10
+	bez 	waitUartTxStat
+	lix 	PAR,0x1801
+	spl		r8			; echo the character
+	pull	r10
+	pull	PAR
+	pull	r9
+	pull	PC
+</pre>
