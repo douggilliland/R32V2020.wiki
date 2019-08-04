@@ -2,6 +2,8 @@
 
 * Each R32V2020 instruction executes 4 clocks of microcode
 * Slots are w_OneHotState[0..3]
+* 50 MHz clock rate
+* 4 clocks = 12.5 MIPS
 
 === Bottleneck ===
 
