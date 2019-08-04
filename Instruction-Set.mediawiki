@@ -236,55 +236,66 @@ The opcode classes are:
 
 === Load/Store Operations ===
 
-==== LDB - Load Data Byte ====
+* Load from the Data Memory into a register
+* Store from a register into the Data Memory
+* DAR (Data Address Register) points to the Data Memory
+* Post increment forms add one, two or four to the DAR (for byte, short, long transfers)
+
+==== LDB[P] - Load Data Byte ====
 
 * Load register from a Data space
 * Size is byte
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   ldb  r8
 </pre>
 
-==== SDB - Store Data Byte ====
+==== SDB[P] - Store Data Byte ====
 
 * Store a register to the Data space
 * Size is byte
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   sdb  r8
 </pre>
 
-==== LDS - Load Data Short ====
+==== LDS[P] - Load Data Short ====
 
 * Load register from a Data space
 * Size is short (16-bits)
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   lds  r8
 </pre>
 
-==== SDS - Store Data Short ====
+==== SDS[P] - Store Data Short ====
 
 * Store a register to the Data space
 * Size is short (16-bits)
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   sds  r8
 </pre>
 
-==== LDL - Load Data Long ====
+==== LDL[P] - Load Data Long ====
 
 * Load register from a Data space
 * Size is long (32-bits)
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   ldl  r8
 </pre>
 
-==== SDL - Store Data Long ====
+==== SDL[P] - Store Data Long ====
 
 * Store a register to the Data space
 * Size is long (32-bits)
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   sdl  r8
@@ -292,41 +303,51 @@ The opcode classes are:
 
 === Peripheral Operations ===
 
-==== LPB - Load Peripheral Byte ====
+* Load from the Peripheral Space into a register
+* Store from a register into the Peripheral Space
+* PAR (Peripheral Address Register) points to the Peripheral Memory
+* Post increment forms add one, two or four to the DAR (for byte, short, long transfers)
+
+==== LPB[P] - Load Peripheral Byte ====
 
 * Load a byte from a peripheral into a register
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   lpb  r8
 </pre>
 
-==== SPB - Store Peripheral Byte ====
+==== SPB[P] - Store Peripheral Byte ====
 
 * Store a register to a peripheral - byte sized
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   spb  r8
 </pre>
 
-==== LPS - Load Peripheral Short ====
+==== LPS[P] - Load Peripheral Short ====
 
 * Load a short from a peripheral into a register
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   lps  r8
 </pre>
 
-==== SPS  - Store Peripheral Short ====
+==== SPS[P]  - Store Peripheral Short ====
 
 * Store a register to a peripheral - short sized
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   sps  r8
 </pre>
 
-==== LPL - Load Peripheral Long ====
+==== LPL[P] - Load Peripheral Long ====
 
 * Load a long from a peripheral into a register
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   lpl  r8
@@ -335,6 +356,7 @@ The opcode classes are:
 ==== SPL  - Store Peripheral Long ====
 
 * Store a register to a peripheral - long sized
+* [P] - increment the DAR after the operation
 * Syntax
 <pre>
   spl  r8
