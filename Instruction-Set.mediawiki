@@ -41,27 +41,17 @@ The opcode classes are:
   hcf
 </pre>
 
-==== RES - RESet the CPU ====
-
-* Resets the program counter to zero
-* Causes a pulse on the reset signal 
-* Has the same effect as pressing the reset line
-* Syntax
-<pre>
-  res
-</pre>
-
 === ALU Operations ===
 
-==== ADS - ADd Store ====
+==== ADD - ADd Store ====
 
 * Add two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  ads r3,r2,r1
-  ; adds r1+r2 and stores in r3
+  add r10,r9,r8
+  ; adds r8+r9 and stores in r10
 </pre>
 
 ==== MUL - MULtiply ====
@@ -71,8 +61,8 @@ The opcode classes are:
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  mul r3,r2,r1
-  ; multiplies r1 * r2 and stores in r3
+  mul r10,r9,r8
+  ; multiplies r8 * r9 and stores in r10
 </pre>
 
 ==== CMP - CoMPare ====
@@ -82,125 +72,126 @@ The opcode classes are:
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  cmp r1,r2
+  cmp r8,r9
+; compares r8 and r9 and sets condition code register bits
 </pre>
 
-==== ORS - OR and Store ====
+==== OR - OR and Store ====
 
 * Logical OR of two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  ors r3,r2,r1
-  ; Logical bit-wise OR of r1 OR r2 and stores in r3
+  or r10,r9,r8
+  ; Logical bit-wise OR of r8 OR r9 and stores in r10
 </pre>
 
-==== ARS - And Registers Store ====
+==== AND - And Registers Store ====
 
 * Logical AND of two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  ars r3,r2,r1
-  ; Logical bit-wise AND of r1 AND r2 and stores in r3
+  and r10,r9,r8
+  ; Logical bit-wise AND of r8 AND r9 and stores in r10
 </pre>
 
-==== XRS - eXclusive-or Register Store ====
+==== XOR - eXclusive-or Register Store ====
 
 * Logical Exclusive-OR of two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  xrs r3,r2,r1
-  ; Logical bit-wise Exclusive-OR of r1 OR r2 and stores in r3
+  xor r10,r9,r8
+  ; Logical bit-wise Exclusive-OR of r8 OR r9 and stores in r10
 </pre>
 
-==== LS1 - Left Shift by 1 ====
+==== SL1 - Shift Left by 1 ====
 
 * Shift register Left by 1 bit
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  ls1 r2,r1
-  ; shift r1 left by 1 bit and stores in r3
+  sl1 r9,r8
+  ; shift r8 left by 1 bit and stores in r9
 </pre>
 
-==== LS8 - Left Shift by 8 bits ====
+==== SL8 - Shift Left by 8 bits ====
 
 * Shift register Left by 8 bit
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  ls8 r2,r1
-  ; shift r1 left by 8 bits and stores in r3
+  sl8 r9,r8
+  ; shift r8 left by 8 bits and stores in r9
 </pre>
 
-==== RS1 - Right Shift by 1 ====
+==== SR1 - Shift Right by 1 ====
 
 * Shift register Right by 1 bit
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  rs1 r2,r1
-  ; shift r1 right by 1 bit and stores in r3
+  sr1 r9,r8
+  ; shift r8 right by 1 bit and stores in r9
 </pre>
 
-==== RS8 - Right Shift by 8 ====
+==== SR8 - Shift Right by 8 ====
 
 * Shift register Right by 8 bits
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  rs1 r2,r1
-  ; shift r1 right by 8 bits and stores in r3
+  sr1 r9,r8
+  ; shift r8 right by 8 bits and stores in r9
 </pre>
 
-==== LR1 - Left Rotate by 1 ====
+==== ROL1 - Rotate Left by 1 ====
 
 * Rotate register Left by 1 bit
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  lr1 r2,r1
-  ; rotates r1 left by 1 bit and stores in r3
+  rol1 r9,r8
+  ; rotates r8 left by 1 bit and stores in r8
 </pre>
 
-==== RR1 - Right Rotate by 1 ====
+==== ROR1 - Rotate Right by 1 ====
 
 * Rotate register Right by 1 bit
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  rr1 r2,r1
-  ; rotates r1 right by 1 bit and stores in r3
+  ror1 r9,r8
+  ; rotates r8 right by 1 bit and stores in r9
 </pre>
 
-==== RA1 - Right Arithmetic shift by 1 ====
+==== ASR - Arithmetic shift Right by 1 ====
 
 * Shift register Right by 1 bit
 * Most significant bit is duplicated (allows for signed math)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  ra1 r2,r1
-  ; shift r1 right by 1 bit and stores in r3
+  asr r9,r8
+  ; shift r8 right by 1 bit and stores in r9
 </pre>
 
 ==== ENS - ENdian Swap ====
 
 * Swaps the endian of a long register into a long register
-** r[31..24] > r[7..0]
-** r[23..16] > r[15..8]
-** r[15..8] > r[23..16]
-** r[7..0] > r[31..24]
+** d[31..24] > d[7..0]
+** d[23..16] > d[15..8]
+** d[15..8] > d[23..16]
+** d[7..0] > d[31..24]
 * Useful for taking byte data packed into the Data RAM and re-ordering it to write it out to a peripheral
 * Syntax
 <pre>
-  ens r2,r1
-  ; endian swap r1 and stores in r3
+  ens r9,r8
+  ; endian swap r8 and stores in r9
 </pre>
 
 === Immediate Operations  ===
@@ -227,11 +218,11 @@ The opcode classes are:
 
 ==== LIX - Load Immediate Extended ====
 
-* Takes the bottom 16-bits of the Instruction and puts it into the lower half of a register
-* Sign extends the most significant bit into the top 16-bits
+* Takes the bottom 20-bits of the Instruction and puts it into the lower half of a register
+* Sign extends the most significant bit into the top 20-bits
 * Syntax
 <pre>
-  lix  r8,0x1234
+  lix  r8,0x12345  ; leaves r8 = 0x00012345
 </pre>
 
 === Load/Store Operations ===
