@@ -25,7 +25,7 @@ Usage: python assembler.py <input assembly>
 <pre>python assembler.py --gen-constants
  </pre>
 
-* Result is like:
+* Result is <a href="https://raw.githubusercontent.com/douggilliland/R32V2020/master/Assembler/OpCodeConstants.vhd">here</a>:
 
 <pre>constant NOP : std_Logic_Vector(7 downto 0) := "00000000";
 constant HCF : std_Logic_Vector(7 downto 0) := "00000001";
