@@ -4,6 +4,8 @@
 * Altera/Intel FPGA EP4CE6 
 * Quartus II
 
+=== Logic Cells by Function ===
+
 {| class="wikitable"
 ! Compilation Hierarchy Node
 ! Logic Cells
