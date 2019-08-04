@@ -40,4 +40,4 @@
 ** i_Op_SDSP
 ** i_Op_LDLP
 ** i_Op_SDLP
-** increment/load Program Counter
+** Load Program Counter (pull PC)
