@@ -1,6 +1,8 @@
 == R32V2020 Resources ==
 
-Logic Cells - 4,979 / 6,272 ( 79 % )
+* Logic Cells - 4,979 / 6,272 ( 79 % )
+* Altera/Intel FPGA EP4CE6 
+* Quartus II
 
 {| class="wikitable"
 ! Compilation Hierarchy Node
