@@ -1,5 +1,7 @@
 == R32V2020 Resources ==
 
+Logic Cells - 4,979 / 6,272 ( 79 % )
+
 {| class="wikitable"
 ! Compilation Hierarchy Node
 ! Logic Cells
