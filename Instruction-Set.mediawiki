@@ -43,7 +43,7 @@ The opcode classes are:
 
 === ALU Operations ===
 
-==== ADD - ADd Store ====
+==== ADD - ADD dtore ====
 
 * Add two registers and store in a third
 * The three registers can be any register (even the same register)
@@ -76,7 +76,7 @@ The opcode classes are:
 ; compares r8 and r9 and sets condition code register bits
 </pre>
 
-==== OR - OR and Store ====
+==== OR - OR registers ====
 
 * Logical OR of two registers and store in a third
 * The three registers can be any register (even the same register)
@@ -87,7 +87,7 @@ The opcode classes are:
   ; Logical bit-wise OR of r8 OR r9 and stores in r10
 </pre>
 
-==== AND - And Registers Store ====
+==== AND - AND registers ====
 
 * Logical AND of two registers and store in a third
 * The three registers can be any register (even the same register)
