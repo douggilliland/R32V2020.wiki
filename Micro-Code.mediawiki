@@ -1,8 +1,10 @@
 == R32V2020 Microcode ==
 
-* 4 clock microcode
+* Each R32V2020 instruction executes 4 clocks of microcode
 * Slots are w_OneHotState[0..3]
+
 === Signals asserted during w_OneHotState[] ===
+
 * w_OneHotState[0]
 ** o_clkInstrRomAddr
 ** increment CPU cycle counter
