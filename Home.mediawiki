@@ -19,6 +19,7 @@
 ** [[Assembler]]
 * [[Adding an Instruction to the ISA]]
 * [[Performance]]
+* [[Micro-Code]]
 * [[Debug and Troubleshooting]]
 
 = Ownership =
