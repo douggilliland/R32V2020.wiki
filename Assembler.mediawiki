@@ -43,7 +43,7 @@ constant RES : std_Logic_Vector(7 downto 0) := "00000010";
 == Simple example ==
 
 <pre>label:
-  ADS r10,r9,r8
+  ADD r10,r9,r8
  </pre>
 
 * Adds r8 plus r9 and stores the result in register r10
@@ -52,7 +52,7 @@ constant RES : std_Logic_Vector(7 downto 0) := "00000010";
 == Branch example ==
 
 <pre>label:
-  ADS r10,r9,r8
+  ADD r10,r9,r8
   BRA label
  </pre>
 
