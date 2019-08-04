@@ -3,6 +3,11 @@
 * Each R32V2020 instruction executes 4 clocks of microcode
 * Slots are w_OneHotState[0..3]
 
+=== Bottleneck ===
+
+* Pull from stack operation is the bottleneck
+** Due to pre-decrement
+
 === Signals asserted during w_OneHotState[] ===
 
 * w_OneHotState[0]
