@@ -48,6 +48,8 @@ The opcode classes are:
 * Add two registers and store in a third
 * The three registers can be any register (even the same register)
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Can be used with r0 to set designation register to zero
+** ex: add r8,r0,r0 ; sets r8 = 0
 * Syntax
 <pre>
   add r10,r9,r8
