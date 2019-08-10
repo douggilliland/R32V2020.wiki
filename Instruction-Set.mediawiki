@@ -61,9 +61,11 @@ The opcode classes are:
 * Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
 * Syntax
 <pre>
-  add r10,r9,r8
-  ; adds r8+r9 and stores in r10
+	lix		r10,7
+	lix		r9,4
+	sub		r8,r9,r10  ; r8 = r10 - r9
 </pre>
+* Result is 3
 
 ==== MULtiply - Multiply two registers ====
 
