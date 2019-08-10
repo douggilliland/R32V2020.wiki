@@ -43,7 +43,7 @@ The opcode classes are:
 
 === ALU Operations ===
 
-==== ADD - ADD dtore ====
+==== ADD two registers ====
 
 * Add two registers and store in a third
 * The three registers can be any register (even the same register)
@@ -54,7 +54,18 @@ The opcode classes are:
   ; adds r8+r9 and stores in r10
 </pre>
 
-==== MUL - MULtiply ====
+==== SUBtract two registers ====
+
+* Add two registers and store in a third
+* The three registers can be any register (even the same register)
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  add r10,r9,r8
+  ; adds r8+r9 and stores in r10
+</pre>
+
+==== MULtiply two registers ====
 
 * Multiplies two registers and store in a third
 * The three registers can be any register (even the same register)
