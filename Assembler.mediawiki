@@ -124,5 +124,3 @@ empty3: .string "foobar,spameggs"</pre>
 <pre>
 python assemblerSpecs.py
  </pre>
-
-* [[Assembler List Files]]
