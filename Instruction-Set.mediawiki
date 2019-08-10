@@ -43,7 +43,7 @@ The opcode classes are:
 
 === ALU Operations ===
 
-==== ADD two registers ====
+==== ADD - Add two registers ====
 
 * Add two registers and store in a third
 * The three registers can be any register (even the same register)
@@ -54,7 +54,7 @@ The opcode classes are:
   ; adds r8+r9 and stores in r10
 </pre>
 
-==== SUBtract two registers ====
+==== SUBtract - Subtract two registers ====
 
 * Add two registers and store in a third
 * The three registers can be any register (even the same register)
@@ -65,7 +65,7 @@ The opcode classes are:
   ; adds r8+r9 and stores in r10
 </pre>
 
-==== MULtiply two registers ====
+==== MULtiply - Multiply two registers ====
 
 * Multiplies two registers and store in a third
 * The three registers can be any register (even the same register)
