@@ -56,6 +56,16 @@ The opcode classes are:
   ; adds r8+r9 and stores in r10
 </pre>
 
+==== ADD Immediate - Add Immediate to register ====
+
+* Add register to immediate and store in a register
+* The two registers can be any register (even the same register)
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  addi r10,r9,0x10  ; adds 0x10+r9 and stores in r10
+</pre>
+
 ==== SUBtract - Subtract two registers ====
 
 * Add two registers and store in a third
@@ -66,6 +76,18 @@ The opcode classes are:
 	lix		r10,7
 	lix		r9,4
 	sub		r8,r9,r10  ; r8 = r10 - r9
+</pre>
+* Result is 3
+
+==== SUBtract Immediate - Subtract immediate from register ====
+
+* Subtract immediate from a register and store in a register
+* The two registers can be any register (even the same register)
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+	lix		r10,7
+	subi		r8,r9,0x4  ; r8 = r10 - 0x4
 </pre>
 * Result is 3
 
@@ -80,6 +102,17 @@ The opcode classes are:
   ; multiplies r8 * r9 and stores in r10
 </pre>
 
+==== MULtiply Immediate - Multiply immediate by register ====
+
+* Multiplies immediate times a register and store in a register
+* The two registers can be any register (even the same register)
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  muli r9,r8,0x5
+  ; multiplies r8 * 5 and stores in r9
+</pre>
+
 ==== CMP - CoMPare ====
 
 * Compares two registers but does not store the result
@@ -89,6 +122,15 @@ The opcode classes are:
 <pre>
   cmp r8,r9
 ; compares r8 and r9 and sets condition code register bits
+</pre>
+
+==== CMPI - CoMPare register and immediate ====
+
+* Compares immediate to register but does not store the result
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  cmpi r8,0x22  ; compares r8 and 0x22 and sets condition code register bits
 </pre>
 
 ==== OR - OR registers ====
@@ -102,6 +144,16 @@ The opcode classes are:
   ; Logical bit-wise OR of r8 OR r9 and stores in r10
 </pre>
 
+==== ORI - OR Immediate register to immediate ====
+
+* Logical OR of immediate and register and store in a register
+* The two registers can be any register (even the same register)
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  ori r9,r8,0x20   ; Logical bit-wise OR of r8 OR 0x20 and stores in r9
+</pre>
+
 ==== AND - AND registers ====
 
 * Logical AND of two registers and store in a third
@@ -113,7 +165,17 @@ The opcode classes are:
   ; Logical bit-wise AND of r8 AND r9 and stores in r10
 </pre>
 
-==== XOR - eXclusive-or Register Store ====
+==== ANDI - AND immediate and register ====
+
+* Logical AND of register and immediate and store in a register
+* The two registers can be any register (even the same register)
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  ando r9,r8,x0fe  ; Logical bit-wise AND of r8 AND 0xFE and stores in r9
+</pre>
+
+==== XOR - eXclusive-or Registers ====
 
 * Logical Exclusive-OR of two registers and store in a third
 * The three registers can be any register (even the same register)
@@ -121,7 +183,17 @@ The opcode classes are:
 * Syntax
 <pre>
   xor r10,r9,r8
-  ; Logical bit-wise Exclusive-OR of r8 OR r9 and stores in r10
+  ; Logical bit-wise Exclusive-OR of r8 XOR r9 and stores in r10
+</pre>
+
+==== XORI - eXclusive-or Register and immediate ====
+
+* Logical Exclusive-OR of two registers and store in a third
+* The three registers can be any register (even the same register)
+* Sets the [https://github.com/douggilliland/R32V2020/wiki/Condition-Code-Register Condition Code Register] bits
+* Syntax
+<pre>
+  xori r9,r9,0xFF  ; Logical bit-wise Exclusive-OR of r8 XOR 0xFF and stores in r9
 </pre>
 
 ==== SL1 - Shift Left by 1 ====
