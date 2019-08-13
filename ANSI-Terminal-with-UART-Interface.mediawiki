@@ -15,8 +15,8 @@ The interface to the ANSI terminal is a [http://www.swtpc.com/mholley/Notebook/H
 == Performance ==
 
 * Measured the performance of the ANSI terminal using the R32V2020 CPU
-** Char Write Speed = 1.37 uS/char or 732K chars/sec
-** Screen Clear Speed = 100.7 uS
-** Screen Scroll Speed = 3.945 uS
+** Char Write Speed = 0.78 uS/char or 1.2M chars/sec
+** Screen Clear Speed = 100.2 uS
+** Screen Scroll Speed = 3.94 uS
 * Performance is much faster than the 60 Hz frame refresh rate
 * Might make sense to add polling for Vertical Sync or possibly double-buffering
