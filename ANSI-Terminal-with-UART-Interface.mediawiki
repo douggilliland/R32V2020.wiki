@@ -12,3 +12,9 @@ The R32V2020 implementation removes the PS/2 keyboard which had UK-101 key mappi
 
 The interface to the ANSI terminal is a [http://www.swtpc.com/mholley/Notebook/Hardware_ACIA.pdf 6850 ACIA] (UART) interface. This interface consists of two memory mapped 8-bit ports - one status/control port and the data port. 
 
+== Performance ==
+
+* Measured the performance of the ANSI terminal using the R32V2020 CPU
+** Char Write Speed = 1.37 uS/char or 732K chars/sec
+** Screen Clear Speed = 100.7 uS
+** Screen Scroll Speed = 3.945 uS
