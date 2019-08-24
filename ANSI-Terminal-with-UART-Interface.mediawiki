@@ -6,7 +6,7 @@ The terminal implements a subset of [http://ascii-table.com/ansi-escape-sequence
 
 The display has hardware cursor support and displays 80 characters per row times 25 rows of characters.
 
-The R32V2020 implementation removes the PS/2 keyboard which had UK-101 key mappings.
+The R32V2020 implementation removes the [[PS-2-Keyboard PS/2 keyboard]] which had UK-101 key mappings.
 
 == Interface ==
 
