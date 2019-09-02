@@ -2,7 +2,7 @@ Based on [https://github.com/nealcrook/multicomp6809 Neal Crook's improvements] 
 
 * Not all FPGA cards have built-in SD Card sockets
 ** On other cards, should be able to wire up to IO pins (if there are any)
-* Application dumps SD Card to the ANSI VGA screen
+* [https://github.com/douggilliland/R32V2020/tree/master/Programs/Peripheral_Tests/P004-SD_Card_Test SD Card Test Application] dumps SD Card to the ANSI VGA screen
 * Original VHDL code was based on the Multicomp design by Grant Searle
 * Enhanced by Neal Crook to support SDHC cards
 * SDHC can be upto 32GByte but this design can only access the low 8GByte
