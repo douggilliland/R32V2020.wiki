@@ -1,4 +1,4 @@
-Based on Neal Crook's improvements to Grant Searle's Multicomp project.
+Based on [https://github.com/nealcrook/multicomp6809 Neal Crook's improvements] to [http://searle.hostei.com/grant/Multicomp/ Grant Searle's Multicomp project].
 
 * Not all FPGA cards have built-in SD Card sockets
 ** On other cards, should be able to wire up to IO pins (if there are any)
