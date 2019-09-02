@@ -7,9 +7,9 @@ Based on [https://github.com/nealcrook/multicomp6809 Neal Crook's improvements] 
 * Enhanced by Neal Crook to support SDHC cards
 * SDHC can be upto 32GByte but this design can only access the low 8GByte
 * Code for R32V2020 RISC CPU
-*
-* SD Card base address is x1000
+
 <pre>
+; SD Card base address is x1000
 ; Register Addresses
 ;    0x1000    SDDATA        read/write data
 ;    0x1001    SDSTATUS      read
