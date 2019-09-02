@@ -25,6 +25,7 @@
 ** [[Seven Segment Display]]
 *** Could be routed for debugging purposes
 ** [[I2C Interface]]
+** [[SD Card Interface]]
 
 = Peripheral Data Sizes =
 
