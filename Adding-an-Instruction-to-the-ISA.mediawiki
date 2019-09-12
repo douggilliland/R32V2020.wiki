@@ -6,6 +6,7 @@ For this example, we will add a new instruction, LIX, which loads a register wit
 
 * Duplicate LIL and shift opcode table values
 ** This may break all past code since the .hex values will be changed for opcodes after the inserted opcode in that category
+** If past code is "broken" then it will need to be recompiled since the opcode decode values will have changed
 ** In this case the LIX will be added after LIU so it won't break past code
 
 Immed	IMM_DEST	Load reg immediate extend	LIX	0	1	0	0	0	0	1	0
@@ -22,7 +23,9 @@ Result will be:
 <pre>
 Constants written to OpCodeConstants.vhd
 </pre>
+
 = Edit OpCodeConstants.vhd =
+
 * Open OpCodeConstants.vhd in editor
 * Copy all
 * Edit OpCodeDecoder.vhd
@@ -31,11 +34,13 @@ Constants written to OpCodeConstants.vhd
 ** If opcode affects writes to register, add to o_WrRegFile
 *** This example does, so added: Op_LIX = '1' or
 * Create Op_ function
+
 = Edit R32V2020.vhd =
+
 * Find similar group opcode
 * Copy and change name to new opcode
 * Take note of all VHDL files which use the similar opcode
-** In this case, the following changed:
+** In this case, the following VHDL files changed:
 *** OpCodeDecoder.vhd (already fixed above)
 *** CCRControl.vhd
 *** RegisterFile.vhd
