@@ -1,5 +1,7 @@
 == 6850 ACIA (UART) Interface ==
 
+* The ACIA interface implements a UART interface
+* UART is similar to [http://www.classiccmp.org/dunfield/r/6850.pdf 6850 part]
 * Used by the USB-Serial Interface
 
 === Default Baud Rate ===
