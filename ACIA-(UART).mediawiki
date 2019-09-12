@@ -62,7 +62,8 @@
 
 ==== Wait for a character from the ACIA and read it ====
 
-<pre>;
+<pre>
+;
 ; waitGetCharFromUART
 ; returns character received in r8
 ; function is blocking until a character is received from the UART
