@@ -1,5 +1,7 @@
 = Example: Add LIX instruction =
 
+For this example, we will add a new instruction, LIX, which loads a register with an extended immediate value.
+
 = Add opcode to ops.csv file =
 
 * Duplicate LIL and shift opcode table values
