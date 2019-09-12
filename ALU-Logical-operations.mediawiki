@@ -1,3 +1,4 @@
 * Bit-wise AND
 * Bit-wise OR
 * Bit-Wise XOR
+* Register-register or register-immediate
