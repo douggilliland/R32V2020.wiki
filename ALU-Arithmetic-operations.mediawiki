@@ -1,14 +1,8 @@
 * Add
 * Multiply ([https://www.intel.com/content/dam/www/programmable/us/en/pdfs/literature/hb/cyclone-iv/cyiv-51004.pdf 18-bits native in FPGA])
+* Subtract
 
-== Subtract two numbers ==
-
-* Complement the appropriate number
-** XOR with r2 (all 1's)
-** Add the two numbers
-** Add r1 (0x1)
-
-== Affect on the Condition Code Register (CCR) ==
+== Effects on the Condition Code Register (CCR) ==
 
 * Arithmetic operations affect the [[Register-File#r3__Condition_Code_Register|
 Condition Code Register]]
