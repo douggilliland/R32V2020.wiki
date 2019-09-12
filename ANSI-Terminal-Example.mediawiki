@@ -8,9 +8,9 @@
 == Psuedo-Code ==
 
 * Check if there is serial data from the USB-Serial port
-* If there is serial data, put the serial to the ANSI Terminal module
+** If there is serial data, put the serial to the ANSI Terminal module
 * Check if there is data from the keyboard
-* If there is data from the keyboard send it out the USB-Serial port
+** If there is data from the keyboard send it out the USB-Serial port
 * Loop forever
 
 == Code ==
