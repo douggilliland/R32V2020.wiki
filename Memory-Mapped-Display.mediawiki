@@ -16,6 +16,10 @@
 * Embedded Multiplier 9-bit elements	0 / 30 ( 0 % )
 * Total PLLs	1 / 2 ( 50 % )
 
+== ASCII Table ==
+
+<img src="https://www.asciitable.com/index/asciifull.gif"></img>
+
 == Extended Character Set Bitmaps ==
 
 * Characters below are from the Ohio Scientific C1P Manual
