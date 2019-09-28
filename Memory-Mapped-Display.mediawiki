@@ -18,6 +18,10 @@
 
 == Extended Character Set Bitmaps ==
 
+* Characters below are from the Ohio Scientific C1P Manual
+* Grant Searle used the UK101 character font
+** Differences noted in red
+
 <img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/Programming/6502/OSI/docs/Character_Set_US/Chars_0x00_0x1f.PNG"></img>
 
 <img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/Programming/6502/OSI/docs/Character_Set_US/Chars_0x80_0xA0.PNG"></img>
