@@ -4,6 +4,10 @@
 * 64 characters per row
 * 32 rows
 
+== Memory Map ==
+
+<img src="https://github.com/douggilliland/R32V2020/raw/master/Architecture/Memory%20Maps/MemoryMappedDisplay.PNG"></img>
+
 = Resources (EP4) =
 
 == Implemented as Character ROM in logic ==
