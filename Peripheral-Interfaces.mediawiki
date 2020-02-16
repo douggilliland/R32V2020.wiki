@@ -9,6 +9,7 @@
 ** 50 MHz clock
 ** 46 of 1K BlockRAM
 * [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card Altera EP4CE15 FPGA board]
+** Mounts on [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 RETRO-EP4CE15] Card
 ** 50 MHz clock
 ** 56 of 1K BlockRAM
 * [http://land-boards.com/blwiki/index.php?title=A-ESTF_V2_EP4CE22_Board Altera EP4CE22 FPGA Board]
