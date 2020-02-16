@@ -2,8 +2,6 @@
 
 * 1024 x 768 VGA resolution
 * 512x384 pixels
-** Doubled pixels horizontally
-** Tripled pixels vertically
-** 512x384 memory organization
+** Doubled pixels
 * Requires "bigger" FPGAs
 * Uses 24x 1K blocks
