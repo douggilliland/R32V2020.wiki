@@ -13,26 +13,26 @@
 ** [http://land-boards.com/blwiki/index.php?title=A-ESTF_V2_EP4CE22_Board Altera EP4CE22 FPGA Board]
 *** 50 MHz clock
 *** 66 of 1K BlockRAM
-** USB-Serial Interface
 
 = Tested Peripheral Interfaces =
 
-*** [[ACIA (UART)]]
-** [[PS/2 Keyboard]]
-** VGA - three versions
-*** [[Memory Mapped Display|Memory Mapped, 64 columns by 32 rows, SVGA resolution]]
-*** [[ANSI Terminal with UART Interface]] (6850 ACIA interface)
+* USB-Serial Interface
+** [[ACIA (UART)]]
+* [[PS/2 Keyboard]]
+* VGA - three versions
+** [[Memory Mapped Display|Memory Mapped, 64 columns by 32 rows, SVGA resolution]]
+** [[ANSI Terminal with UART Interface]] (6850 ACIA interface)
 ** [[Bit Mapped Display|Bit Mapped Display 300x200 pixels]] - Requires "bigger" FPGAs - Uses 8x 1K blocks (WIP
-** (4) [[Pushbutton Switches]] and (8) DIP switches
-** (4) [[Individual LEDs]]
-** (12) [[LED Ring]]
-** [[Music/Note]] Generation via Buzzer
-*** 128 Tones
-**** Expanding to Grand Piano scale
-** [[Seven Segment Display]]
-*** Could be routed for debugging purposes
-** [[I2C Interface]]
-** [[SD Card Interface]]
+* (4) [[Pushbutton Switches]] and (8) DIP switches
+* (4) [[Individual LEDs]]
+* (12) [[LED Ring]]
+* [[Music/Note]] Generation via Buzzer
+** 128 Tones
+*** Expanding to Grand Piano scale
+* [[Seven Segment Display]]
+** Could be routed for debugging purposes
+* [[I2C Interface]]
+* [[SD Card Interface]]
 
 = Peripheral Data Sizes =
 
