@@ -28,7 +28,7 @@ Not all of the above cards have support for the following.
 ** [[ACIA (UART)]]
 * [[PS/2 Keyboard]]
 * VGA - three versions
-** [[Memory Mapped Display|Memory Mapped, 64 columns by 32 rows, SVGA resolution]]
+** [[Memory Mapped Character Display|Memory Mapped, 64 columns by 32 rows, SVGA resolution]]
 ** [[ANSI Terminal with UART Interface]] (6850 ACIA interface)
 ** [[Bit Mapped Display|Bit Mapped Display 320x240 pixels]] - Requires "bigger" FPGAs - Uses (10) 1K blocks (WIP)
 * (4) [[Pushbutton Switches]] and (8) DIP switches
