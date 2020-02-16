@@ -16,9 +16,10 @@
 ** USB-Serial Interface
 *** [[ACIA (UART)]]
 ** [[PS/2 Keyboard]]
-** VGA - two versions
+** VGA - three versions
 *** [[Memory Mapped Display|Memory Mapped, 64 columns by 32 rows, SVGA resolution]]
 *** [[ANSI Terminal with UART Interface]] (6850 ACIA interface)
+** [[Bit Mapped Display|Bit Mapped Display 300x200 pixels]] - Requires "bigger" FPGAs - Uses 8x 1K blocks (WIP
 ** (4) [[Pushbutton Switches]] and (8) DIP switches
 ** (4) [[Individual LEDs]]
 ** (12) [[LED Ring]]
