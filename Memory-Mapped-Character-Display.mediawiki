@@ -1,9 +1,10 @@
 = Description =
 
+* XGA
+** 800x600
 * 2KB memory space
 * 64 characters per row
 * 32 rows
-* XGA - 800x600
 
 == Memory Map ==
 
