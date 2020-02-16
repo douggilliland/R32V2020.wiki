@@ -10,16 +10,16 @@
 
 <img src="https://github.com/douggilliland/R32V2020/raw/master/Architecture/Memory%20Maps/MemoryMappedDisplay.PNG"></img>
 
-= Resources (EP4) =
+= Resources =
 
 * Character ROM - implemented in logic
-* 256 characters
-* Total logic elements	816 / 6,272 ( 13 % )
-* Total registers	23
-* Total pins	20 / 92 ( 22 % )
-* Total memory bits	16,384 / 276,480 ( 6 % )
-* Embedded Multiplier 9-bit elements	0 / 30 ( 0 % )
-* Total PLLs	1 / 2 ( 50 % )
+** 256 characters
+* Total logic elements: 816
+* Total registers: 23
+* Total pins: 20
+* Total memory bits: 16,384
+* Embedded Multiplier 9-bit elements: 0
+* Total PLLs: 1
 
 = ASCII Table =
 
