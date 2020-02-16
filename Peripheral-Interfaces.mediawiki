@@ -22,6 +22,8 @@
 
 = Tested Peripheral Interfaces =
 
+Not all of the above cards have support for the following.
+
 * USB-Serial Interface
 ** [[ACIA (UART)]]
 * [[PS/2 Keyboard]]
