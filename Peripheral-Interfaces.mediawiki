@@ -1,4 +1,4 @@
-* Peripheral hardware that has been tested with the [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project]
+This is the Peripheral hardware that has been tested with the [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project]
 
 = FPGA Cards =
 
