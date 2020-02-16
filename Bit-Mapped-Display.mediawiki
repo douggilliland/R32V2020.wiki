@@ -1,4 +1,4 @@
-WIP
+'''WIP'''
 
 * 1024 x 768 VGA resolution
 * 512x384 pixels
