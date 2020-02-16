@@ -1,0 +1,1 @@
+The EEPROM access is via I2C.
