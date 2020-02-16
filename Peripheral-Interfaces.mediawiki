@@ -3,7 +3,7 @@
 = FPGA Cards =
 
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4 Land Boards RETRO-EP4] Card
-** Purchased [https://www.waveshare.com/wiki/CoreEP4CE6 WaveShare Altera EP4CE6 FPGA board]
+** Mounts [https://www.waveshare.com/wiki/CoreEP4CE6 WaveShare Altera EP4CE6 FPGA board]
 ** 50 MHz clock
 ** 30 of 1K BlockRAM
 * Purchased [http://land-boards.com/blwiki/index.php?title=A-C4E6_Cyclone_IV_FPGA_EP4CE6E22C8N_Development_Board Altera EP4CE6 FPGA board]
@@ -13,7 +13,7 @@
 ** 50 MHz clock
 ** 46 of 1K BlockRAM
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 Land Boards RETRO-EP4CE15] Card
-** Purchased [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH Altera EP4CE15 FPGA board]
+** Mounts [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH Altera EP4CE15 FPGA board]
 ** 50 MHz clock
 ** 56 of 1K BlockRAM
 * Purchased [http://land-boards.com/blwiki/index.php?title=A-ESTF_V2_EP4CE22_Board Altera EP4CE22 FPGA Board]
