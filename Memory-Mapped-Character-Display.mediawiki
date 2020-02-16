@@ -11,7 +11,7 @@
 
 = Resources (EP4) =
 
-== Implemented as Character ROM in logic ==
+== Character ROM - implemented in logic ==
 
 * 256 characters
 * Total logic elements	816 / 6,272 ( 13 % )
