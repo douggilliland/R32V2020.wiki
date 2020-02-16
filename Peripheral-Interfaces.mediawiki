@@ -53,8 +53,8 @@ Not all of the above cards have support for the following.
 
 * x0000-x07FF (2KB) - [[Memory Mapped Display]] (V001)
 * x0000-x07FF (2KB) - [[ANSI Terminal with UART Interface]] (V002)
-* x0800-x0FFF (2KB) - [[PS/2 Keyboard]] Data
-* x1000-x17FF (2KB) - [[PS/2 Keyboard]] Status
+* x0800-x0FFF (2KB) - [[PS/2 Keyboard]] Data/Status
+* x1000-x7FFF (2KB) - [[SD Card]]
 * x1800-x1FFF (2KB) - [[ACIA (UART)]]
 * x2000-x28FF (2KB) - [[Pushbutton Switches]]
 * x2800-x2FFF (2KB) - [[Individual LEDs]]
@@ -64,3 +64,5 @@ Not all of the above cards have support for the following.
 * x4800-x4FFF (2KB) - [[LED Ring]]
 * x5000-x57FF (2KB) - [[I/O Latch]]
 * x5800-x5FFF (2KB) - [[I2C Interface]]
+* x6000-x67FF (2KB) - [[SPI Interface]]
+* x6800-x6FFF (2KB) - [[EEPROM I2C Interface]]
