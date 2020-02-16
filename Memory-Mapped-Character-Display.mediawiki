@@ -30,14 +30,14 @@
 * Grant Searle used the UK101 character font
 * Differences noted in red
 
-<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/Programming/6502/OSI/docs/Character_Set_US/Chars_0x00_0x1f.PNG"></img>
+<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/6502/OSI/docs/Character_Set_US/Chars_0x00_0x1f.PNG"></img>
 
-<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/Programming/6502/OSI/docs/Character_Set_US/Chars_0x80_0xA0.PNG"></img>
+<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/6502/OSI/docs/Character_Set_US/Chars_0x80_0xA0.PNG"></img>
 
-<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/Programming/6502/OSI/docs/Character_Set_US/Chars_0xA1_0xC3.PNG"></img>
+<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/6502/OSI/docs/Character_Set_US/Chars_0xA1_0xC3.PNG"></img>
 
-<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/Programming/6502/OSI/docs/Character_Set_US/Chars_0xC4_0xCA.PNG"></img>
+<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/6502/OSI/docs/Character_Set_US/Chars_0xC4_0xCA.PNG"></img>
 
-<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/Programming/6502/OSI/docs/Character_Set_US/Chars_0xCB_0xED.PNG"></img>
+<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/6502/OSI/docs/Character_Set_US/Chars_0xCB_0xED.PNG"></img>
 
-<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/Programming/6502/OSI/docs/Character_Set_US/Chars_0xEE_0xFF.PNG"></img>
+<img src="https://raw.githubusercontent.com/douggilliland/Retro-Computers/master/6502/OSI/docs/Character_Set_US/Chars_0xEE_0xFF.PNG"></img>
