@@ -1,7 +1,7 @@
 = Description =
 
 * XGA
-** 800x600
+** 800x600 resolution
 * 2KB memory space
 * 64 characters per row
 * 32 rows
