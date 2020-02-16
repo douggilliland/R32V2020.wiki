@@ -2,6 +2,10 @@
 
 = FPGA Cards =
 
+* [https://www.waveshare.com/wiki/CoreEP4CE6 Altera EP4CE6 FPGA board]
+** Mounts on Land Boards [http://land-boards.com/blwiki/index.php?title=RETRO-EP4 RETRO-EP4] Card
+** 50 MHz clock
+** 30 of 1K BlockRAM
 * Purchased [http://land-boards.com/blwiki/index.php?title=A-C4E6_Cyclone_IV_FPGA_EP4CE6E22C8N_Development_Board Altera EP4CE6 FPGA board]
 ** 50 MHz clock
 ** 30 of 1K BlockRAM
