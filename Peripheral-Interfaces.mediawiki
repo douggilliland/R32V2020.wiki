@@ -15,7 +15,7 @@
 *** 66 of 1K BlockRAM
 ** USB-Serial Interface
 
-== Tested Peripheral Interfaces ==
+= Tested Peripheral Interfaces =
 
 *** [[ACIA (UART)]]
 ** [[PS/2 Keyboard]]
