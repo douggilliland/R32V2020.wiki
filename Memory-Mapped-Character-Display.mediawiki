@@ -1,16 +1,16 @@
-# Description
+= Description =
 
 * 2KB memory space
 * 64 characters per row
 * 32 rows
 
-## Memory Map
+== Memory Map ==
 
 <img src="https://github.com/douggilliland/R32V2020/raw/master/Architecture/Memory%20Maps/MemoryMappedDisplay.PNG"></img>
 
 = Resources (EP4) =
 
-## Implemented as Character ROM in logic
+== Implemented as Character ROM in logic ==
 
 * 256 characters
 * Total logic elements	816 / 6,272 ( 13 % )
@@ -20,11 +20,11 @@
 * Embedded Multiplier 9-bit elements	0 / 30 ( 0 % )
 * Total PLLs	1 / 2 ( 50 % )
 
-## ASCII Table
+== ASCII Table ==
 
 <img src="https://www.asciitable.com/index/asciifull.gif"></img>
 
-## Extended Character Set Bitmaps
+== Extended Character Set Bitmaps ==
 
 * Characters below are from the Ohio Scientific C1P Manual
 * Grant Searle used the UK101 character font
