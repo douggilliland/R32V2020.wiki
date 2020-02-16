@@ -3,8 +3,8 @@
 * XGA
 ** 800x600 resolution
 * 2KB memory space
-* 64 characters per row
-* 32 rows
+* 64 characters per row (6 bits)
+* 32 rows (5 bits)
 
 == Memory Map ==
 
