@@ -1,6 +1,9 @@
-* 640 x 480 VGA resolution
-* 320x240 pixels
-** Doubled pixels
-** 512x256 memory organization
+WIP
+
+* 1024 x 768 VGA resolution
+* 512x384 pixels
+** Doubled pixels horizontally
+** Tripled pixels vertically
+** 512x384 memory organization
 * Requires "bigger" FPGAs
-* Uses 8x 1K blocks (WIP)
+* Uses 24x 1K blocks
