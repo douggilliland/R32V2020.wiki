@@ -1,0 +1,5 @@
+* clang is used to create LLVM IR
+* Install clang
+<pre>
+sudo apt-get install clang
+</pre>
