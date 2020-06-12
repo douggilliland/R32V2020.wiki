@@ -30,3 +30,4 @@ define i32 @square(i32 %a) #0 {
   ret i32 %4
 }
 </pre>
+* [https://jonathan2251.github.io/lbd/llvmstructure.html Tutorial for Writing Backend for a RISC style CPU (very similar (ISA)]
