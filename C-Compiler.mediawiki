@@ -3,3 +3,30 @@
 <pre>
 sudo apt-get install clang
 </pre>
+* Create LLVM IR
+<pre>
+clang -S -emit-llvm foo.c
+</pre>
+* Example Source File
+<pre>
+int square(int a)
+{
+        return(a*a);
+}
+</pre>
+* .ll Output for example
+<pre>
+; ModuleID = 'foo.c'
+target datalayout = "e-m:e-p:32:32-i64:64-v128:64:128-a:0:32-n32-S64"
+target triple = "armv6--linux-gnueabihf"
+
+; Function Attrs: nounwind
+define i32 @square(i32 %a) #0 {
+  %1 = alloca i32, align 4
+  store i32 %a, i32* %1, align 4
+  %2 = load i32, i32* %1, align 4
+  %3 = load i32, i32* %1, align 4
+  %4 = mul nsw i32 %2, %3
+  ret i32 %4
+}
+</pre>
