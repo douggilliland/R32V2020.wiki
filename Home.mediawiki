@@ -17,6 +17,7 @@
 * [[Peripheral Interfaces]] - Peripheral IP that was developed under [http://searle.hostei.com/grant/Multicomp/index.html Multicomp project], [https://github.com/mvvproject/ReVerSE-U16 ReVerSE-16 project] and other projects.
 * [[Software Support]] - R32V2020 Software Support document(s).
 ** [[Assembler]]
+** [[C Compiler]]
 * [[Adding an Instruction to the ISA]]
 * [[Performance]]
 * [[Micro-Code]]
