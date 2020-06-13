@@ -30,6 +30,7 @@ define i32 @square(i32 %a) #0 {
   ret i32 %4
 }
 </pre>
+* [http://llvm.org/docs/WritingAnLLVMBackend.html Writing an LLVM Backend]
 * [https://jonathan2251.github.io/lbd/llvmstructure.html Tutorial for Writing Backend for a RISC style CPU (very similar (ISA)]
 * [https://opus4.kobv.de/opus4-fau/files/1108/tricore_llvm.pdf Writing a backend for the Tricore CPU (pdf)]
 ** [https://reup.dmcs.pl/wiki/images/7/7a/Tricore-llvm-slides.pdf Slide show for Tricore CPU]
