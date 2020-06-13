@@ -35,3 +35,4 @@ define i32 @square(i32 %a) #0 {
 <pre>
 -emit-llvm
 </pre>
+* [https://releases.llvm.org/download.html LLVM Installers includes clang]
