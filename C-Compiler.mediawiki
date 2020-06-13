@@ -31,6 +31,7 @@ define i32 @square(i32 %a) #0 {
 }
 </pre>
 * [https://jonathan2251.github.io/lbd/llvmstructure.html Tutorial for Writing Backend for a RISC style CPU (very similar (ISA)]
+* [https://opus4.kobv.de/opus4-fau/files/1108/tricore_llvm.pdf file:///C:/Users/HPz420/Downloads/tricore_llvm.pdf Writing a backend for the TriCore CPU]
 * [https://godbolt.org Godbolt Compiler Explorer] - set option to 
 <pre>
 -emit-llvm
