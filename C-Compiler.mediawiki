@@ -36,3 +36,8 @@ define i32 @square(i32 %a) #0 {
 -emit-llvm
 </pre>
 * [https://releases.llvm.org/download.html LLVM Installers includes clang]
+** Windows install option
+** Command line
+<pre>
+"c:\Program Files\LLVM\bin\clang" -S -emit-llvm -O0 foo.c
+</pre>
