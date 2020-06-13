@@ -35,7 +35,7 @@ define i32 @square(i32 %a) #0 {
 ** [https://reup.dmcs.pl/wiki/images/7/7a/Tricore-llvm-slides.pdf Slide show for Tricore CPU]
 * [https://godbolt.org Godbolt Compiler Explorer] - set option to 
 <pre>
--emit-llvm
+-S -emit-llvm -O0
 </pre>
 * [https://releases.llvm.org/download.html LLVM Installers includes clang]
 ** Windows install option
