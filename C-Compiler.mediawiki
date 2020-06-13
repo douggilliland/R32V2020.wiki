@@ -31,3 +31,7 @@ define i32 @square(i32 %a) #0 {
 }
 </pre>
 * [https://jonathan2251.github.io/lbd/llvmstructure.html Tutorial for Writing Backend for a RISC style CPU (very similar (ISA)]
+* [https://godbolt.org Godbolt Compiler Explorer] - set option to 
+<pre>
+-emit-llvm
+</pre>
