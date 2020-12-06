@@ -102,7 +102,7 @@ The opcode classes are:
   ; multiplies r8 * r9 and stores in r10
 </pre>
 
-==== MULtiply Immediate - Multiply immediate by register ====
+==== MULtiply Immediate - Multiply register by an immediate ====
 
 * Multiplies immediate times a register and store in a register
 * The two registers can be any register (even the same register)
