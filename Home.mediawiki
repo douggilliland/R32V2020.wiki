@@ -1,6 +1,7 @@
 = R32V2020 - 32-Bit RISC =
 
 * R32V2020 is a 32-bit RISC CPU.
+* R32V2020 runs at 12.5 MIPS with a 50 MHz clock (4 clocks per instruction).
 * R32V2020 is [[Why VHDL for the R32V2020|written in VHDL]].
 * R32V2020 is intended to be [[Target Hardware|implemented in an FPGA]].
 * R32V2020 is a '''non-'''[https://en.wikipedia.org/wiki/Von_Neumann_architecture Von Neumann architecture] so it may be unfamiliar at first glance.
