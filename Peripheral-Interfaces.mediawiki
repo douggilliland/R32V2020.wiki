@@ -13,7 +13,10 @@ This is the Peripheral hardware that has been tested with the [http://searle.hos
 ** 50 MHz clock
 ** 46 of 1K BlockRAM
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 Land Boards RETRO-EP4CE15] Card
-** Mounts [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH Altera EP4CE15 FPGA board]
+** Mounts [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH Altera Cyclone IV EP4CE15 FPGA board]
+** Mounts [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE55_FPGA_Card QMTECH Altera Cyclone IV EP4CE55 FPGA board]
+** Mounts [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QMTECH Altera Cyclone V 5CEFA2F23FPGA board]
+** Mounts [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QMTECH Altera Cyclone V 5CEFA5F23 FPGA board]
 ** 50 MHz clock
 ** 56 of 1K BlockRAM
 * Purchased [http://land-boards.com/blwiki/index.php?title=A-ESTF_V2_EP4CE22_Board Altera EP4CE22 FPGA Board]
