@@ -49,7 +49,7 @@ Not all of the above cards have support for the following.
 * Short devices connect to d0-d15
 * Long devices connect to d0-d31
 
-= Memory Map =
+= Peripheral Memory Map =
 
 * x0000-x07FF (2KB) - [[Memory Mapped Display]] (V001)
 * x0000-x07FF (2KB) - [[ANSI Terminal with UART Interface]] (V002)
