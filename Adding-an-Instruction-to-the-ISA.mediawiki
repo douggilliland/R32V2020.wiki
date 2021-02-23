@@ -27,15 +27,13 @@ Constants written to OpCodeConstants.vhd
 = Edit R32V2020_Pkg.vhd =
 
 * Opcodes are packaged in R32V2020_Pkg.vhd
+* Open OpCodeConstants.vhd in editor
 * Copy all OpCodeConstants.vhd
 * Replace in R32V2020_Pkg.vhd
 
 = Edit OpCodeConstants.vhd =
 
-* Open OpCodeConstants.vhd in editor
-* Copy all
 * Edit OpCodeDecoder.vhd
-** Find constants section and replace by Pasting the new constants table
 ** Add opcode to entity
 ** If opcode affects writes to register, add to o_WrRegFile
 *** This example does, so added: Op_LIX = '1' or
