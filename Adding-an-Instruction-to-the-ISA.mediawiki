@@ -24,6 +24,12 @@ Result will be:
 Constants written to OpCodeConstants.vhd
 </pre>
 
+= Edit R32V2020_Pkg.vhd =
+
+* Opcodes are packaged in R32V2020_Pkg.vhd
+* Copy all OpCodeConstants.vhd
+* Replace in R32V2020_Pkg.vhd
+
 = Edit OpCodeConstants.vhd =
 
 * Open OpCodeConstants.vhd in editor
