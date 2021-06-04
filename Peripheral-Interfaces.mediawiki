@@ -2,6 +2,13 @@ This is the Peripheral hardware that has been tested with the [http://searle.hos
 
 = FPGA Cards =
 
+* [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 Land Boards RETRO-EP4CE15] Card
+** Mounts [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH Altera Cyclone IV EP4CE15 FPGA board]
+** Mounts [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE55_FPGA_Card QMTECH Altera Cyclone IV EP4CE55 FPGA board]
+** Mounts [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QMTECH Altera Cyclone V 5CEFA2F23 FPGA board]
+** Mounts [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QMTECH Altera Cyclone V 5CEFA5F23 FPGA board]
+** 50 MHz clock
+** 56 of 1K BlockRAM
 * [http://land-boards.com/blwiki/index.php?title=RETRO-EP4 Land Boards RETRO-EP4] Card
 ** Mounts [https://www.waveshare.com/wiki/CoreEP4CE6 WaveShare Altera Cyclone IV EP4CE6 FPGA board]
 ** 50 MHz clock
@@ -12,13 +19,6 @@ This is the Peripheral hardware that has been tested with the [http://searle.hos
 * Purchased [http://land-boards.com/blwiki/index.php?title=A-C4E10_Cyclone_IV_FPGA_EP4CE10E22C8N_Development_Board Altera EP4CE10 FPGA board]
 ** 50 MHz clock
 ** 46 of 1K BlockRAM
-* [http://land-boards.com/blwiki/index.php?title=RETRO-EP4CE15 Land Boards RETRO-EP4CE15] Card
-** Mounts [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE15_FPGA_Card QMTECH Altera Cyclone IV EP4CE15 FPGA board]
-** Mounts [http://land-boards.com/blwiki/index.php?title=QMTECH_EP4CE55_FPGA_Card QMTECH Altera Cyclone IV EP4CE55 FPGA board]
-** Mounts [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QMTECH Altera Cyclone V 5CEFA2F23 FPGA board]
-** Mounts [http://land-boards.com/blwiki/index.php?title=QM_Tech_Cyclone_V_FPGA_Board QMTECH Altera Cyclone V 5CEFA5F23 FPGA board]
-** 50 MHz clock
-** 56 of 1K BlockRAM
 * Purchased [http://land-boards.com/blwiki/index.php?title=A-ESTF_V2_EP4CE22_Board Altera EP4CE22 FPGA Board]
 ** 50 MHz clock
 ** 66 of 1K BlockRAM
