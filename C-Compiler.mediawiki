@@ -46,3 +46,7 @@ define i32 @square(i32 %a) #0 {
 <pre>
 "c:\Program Files\LLVM\bin\clang" -S -emit-llvm -O0 foo.c
 </pre>
+
+== GCC Toolchain==
+
+* [https://atgreen.github.io/ggx/?fbclid=IwAR3oGRpUKzfx56UW2-LcfpXV5Ov1jfBg96q3_ZwDCEoX9wLAHAamR2UWMSg How To Retarget the GNU Toolchain in 21 Patches]
